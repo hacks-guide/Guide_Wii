@@ -46,7 +46,7 @@ It is much safer to use [ModMii](modmii) (Windows only) to update your Wii to 4.
 
 ### 第二部分 - 安装
 
-1. 关闭 Wii。 按住 RESET，然后再打开。
+1. 关闭 Wii。按住 RESET，然后再打开。
 2. In the Priiloader menu, select `Homebrew Channel`.
    - If the Priiloader menu does not appear, please [install it immediately](priiloader). 本指南需要 Priiloader。
 3. 启动 YAWM ModMii Edition。

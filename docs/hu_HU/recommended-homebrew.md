@@ -58,7 +58,7 @@ Ez az oldal tartalmaz további útmutatókatm amik segíthetnek neked a moddolá
 - [WAD-ok telepítése a YAWMME](yawmme)-val
 - [Játék lemezek dumpolása játék mentések létrehozásához](dump-games)
 - [A játék mentéseid kezelése](backups)
-- [Wii játék mentések betöltése](wii-loaders)
+- [Loading Wii game backups](loaders)
 - [Wii játék parancsikon létrehozása a játék mentéseidhez](wiigsc)
 - [A Wii módosítása témákkal](themes)
 

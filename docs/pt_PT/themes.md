@@ -155,7 +155,7 @@ Unfortunately, because of the codebase difference between the original WiiFlow a
 
 - Wii Theme Team Creations v2
 - An SD card or USB drive
-- [WiiFlow Lite](wii-loaders#wiiflow-lite)
+- [WiiFlow Lite](loaders#wiiflow-lite)
 - What you need
 - [Rhapsodii Shima](https://gbatemp.net/threads/rhapsodii-shima-5-4.555062/)
 
@@ -172,7 +172,7 @@ Unfortunately, because of the codebase difference between the original WiiFlow a
 
 - Wii Theme Team Creations v2
 - An SD card or USB drive
-- [USB Loader GX](wii-loaders#usb-loader-gx)
+- [USB Loader GX](loaders#usb-loader-gx)
 - What you need
 - A [theme](https://gbatemp.net/threads/dark-wii-usb-loader-gx-themes.584493/), this link contains an assortment of dark themes
 

@@ -247,7 +247,7 @@ Se hai già dei giochi nella tua unità e TinyWiiBackupManager ti chiede di norm
 
 Una volta configurati i cIOS, potrai poi usare USB Loader GX o WiiFlow per avviare i giochi dalla tua scheda SD o unità USB. Potrai anche usare Nintendont per avviare i giochi GameCube.\*\*
 
-[Guida su Nintendont](nintendont){.btn .btn-solid} [Guida sui USB loader](wii-loaders){.btn .btn-solid}
+[View the Nintendont Guide](nintendont){.btn .btn-solid} [View the Wii Loaders Guide](loaders){.btn .btn-solid}
 
 :::
 

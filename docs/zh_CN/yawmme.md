@@ -1,7 +1,6 @@
 # YAWM ModMii Edition
 
-YAWM ModMii Edition 是一款安装 WAD 和启动自制应用程序的应用程序。
-本教程将向您介绍如何安装 WAD。
+YAWM ModMii Edition 是一款安装 WAD 和启动自制应用程序的应用程序。本教程将向您介绍如何安装 WAD。
 
 ## 需要
 

@@ -62,7 +62,7 @@ DO NOT use any of the MAC address examples shown in this guide, as they will sim
 12. Copy the `private` folder and the `boot.elf` file from the downloaded `.zip` file to the root of your SD card.
 
 13. 取出 SD 卡并将其插入 Wii 中。
-    - 必须将 SD 卡插入 Wii 前面的 SD 卡槽中。 使用插入到 Wii USB 接口的 USB 读卡器是无效的。
+    - 必须将 SD 卡插入 Wii 前面的 SD 卡槽中。使用插入到 Wii USB 接口的 USB 读卡器是无效的。
 
 14. 取出 SD 卡并将其插入 Wii 中。
 
@@ -148,7 +148,7 @@ DO NOT use any of the MAC address examples shown in this guide, as they will sim
 11. Copy `boot.elf` from the hackmii_installer_v1.2 `.zip` to the root of your SD card.
 
 12. 取出 SD 卡并将其插入 Wii 中。
-    - 必须将 SD 卡插入 Wii 前面的 SD 卡槽中。 使用插入到 Wii USB 接口的 USB 读卡器是无效的。
+    - 必须将 SD 卡插入 Wii 前面的 SD 卡槽中。使用插入到 Wii USB 接口的 USB 读卡器是无效的。
 
 13. 取出 SD 卡并将其插入 Wii 中。
 

@@ -160,7 +160,7 @@ Please read the below information before proceeding further.
 
    ![](/images/bootmii/BootMii_Backup.png)
 
-7. NANDバックアップが開始します。 進行状況は画面に表示されます。
+7. NANDバックアップが開始します。進行状況は画面に表示されます。
 
    - "Bad Blocks" are normal. NANDバックアップでいくつか表示されても問題はありません。
 

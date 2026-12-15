@@ -155,7 +155,7 @@ Unfortunately, because of the codebase difference between the original WiiFlow a
 
 - Una consola Wii
 - Extract MyMenuifyMod.zip to your SD card or USB drive.
-- [WiiFlow Lite](wii-loaders#wiiflow-lite)
+- [WiiFlow Lite](loaders#wiiflow-lite)
 - Si necesitas ayuda con cualquier cosa en este tutorial, por favor entras <a href="https://discord.gg/rc24">el servidor Discord de RiiConnect24</a> (recomendado) o <a href="mailto:support@riiconnect24.net">envias un correo electronico a support@riiconnect24.net</a>.
 - [Rhapsodii Shima](https://gbatemp.net/threads/rhapsodii-shima-5-4.555062/)
 
@@ -172,7 +172,7 @@ Unfortunately, because of the codebase difference between the original WiiFlow a
 
 - Una consola Wii
 - Extract MyMenuifyMod.zip to your SD card or USB drive.
-- [USB Loader GX](wii-loaders#usb-loader-gx)
+- [USB Loader GX](loaders#usb-loader-gx)
 - Si necesitas ayuda con cualquier cosa en este tutorial, por favor entras <a href="https://discord.gg/rc24">el servidor Discord de RiiConnect24</a> (recomendado) o <a href="mailto:support@riiconnect24.net">envias un correo electronico a support@riiconnect24.net</a>.
 - A [theme](https://gbatemp.net/threads/dark-wii-usb-loader-gx-themes.584493/), this link contains an assortment of dark themes
 

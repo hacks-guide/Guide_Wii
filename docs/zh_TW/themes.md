@@ -155,7 +155,7 @@ Unfortunately, because of the codebase difference between the original WiiFlow a
 
 - There are other resources for Wii Menu themes, but they might be in csm form (ready to install on the Wii). If the csm doesn't match the version and region of your Wii Menu, try to convert it to mym with ThemeMii Mod, and then convert it back to csm with the instructions here using the version and region of your Wii Menu.
 - 一張 SD 卡或 USB 隨身碟
-- [WiiFlow Lite](wii-loaders#wiiflow-lite)
+- [WiiFlow Lite](loaders#wiiflow-lite)
 - 如果您需要有關本手冊的任何幫助，請加入 <a href="https://discord.gg/rc24">RiiConnect24 的 Discord 伺服器</a>（推薦）或 <a href="mailto:support@riiiconnect24.net">發送電子郵件至 support@riiiconnect24.net</a>。
 - [Rhapsodii Shima](https://gbatemp.net/threads/rhapsodii-shima-5-4.555062/)
 
@@ -172,7 +172,7 @@ Unfortunately, because of the codebase difference between the original WiiFlow a
 
 - There are other resources for Wii Menu themes, but they might be in csm form (ready to install on the Wii). If the csm doesn't match the version and region of your Wii Menu, try to convert it to mym with ThemeMii Mod, and then convert it back to csm with the instructions here using the version and region of your Wii Menu.
 - 一張 SD 卡或 USB 隨身碟
-- [USB Loader GX](wii-loaders#usb-loader-gx)
+- [USB Loader GX](loaders#usb-loader-gx)
 - 如果您需要有關本手冊的任何幫助，請加入 <a href="https://discord.gg/rc24">RiiConnect24 的 Discord 伺服器</a>（推薦）或 <a href="mailto:support@riiiconnect24.net">發送電子郵件至 support@riiiconnect24.net</a>。
 - A [theme](https://gbatemp.net/threads/dark-wii-usb-loader-gx-themes.584493/), this link contains an assortment of dark themes
 

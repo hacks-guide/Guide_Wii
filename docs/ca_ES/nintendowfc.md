@@ -90,7 +90,7 @@ A method for Wiimmfi patching which automatically patches game backups in the la
 #### str2hax Method
 
 - A Wii with an Internet connection
-- [USB Loader GX or WiiFlow Lite](wii-loaders)
+- [USB Loader GX or WiiFlow Lite](loaders)
 
 #### Instructions
 

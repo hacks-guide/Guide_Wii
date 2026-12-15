@@ -1,6 +1,6 @@
 # SysCheck
 
-SysCheck 列出了 Wii 上的所有 IOS 和 cIOS，以及关于它们各自的一些信息。 它还提供了其它一些有用的信息。 当您的 Wii 存在与 IOS 有关的问题时，有人可能会要求您进行 SysCheck。
+SysCheck 列出了 Wii 上的所有 IOS 和 cIOS，以及关于它们各自的一些信息。它还提供了其它一些有用的信息。当您的 Wii 存在与 IOS 有关的问题时，有人可能会要求您进行 SysCheck。
 
 ## 需要
 

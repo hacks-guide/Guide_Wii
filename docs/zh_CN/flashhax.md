@@ -1,6 +1,6 @@
 # RiiConnect24
 
-FlashHax是一个用于 Wii 的漏洞，通过使用 Internet Channel 来触发。 不像其他漏洞，这个漏洞不需要SD卡。
+FlashHax是一个用于 Wii 的漏洞，通过使用 Internet Channel 来触发。不像其他漏洞，这个漏洞不需要SD卡。
 
 ## 需要
 

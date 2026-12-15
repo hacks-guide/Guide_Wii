@@ -50,7 +50,7 @@
 - [Priiloader](priiloader)
 - [Recovery mód](recovery-mode)
 - [A HackMii Installer újraindítása](hackmii)
-- [A Wii NAND gyárira visszaállítása](wii-factory-reset)
+- [Restoring The Wii NAND to Stock](factory-reset)
 - [A Wii Menu frissítése v4.3-ra](update)
 - [YAWM ModMii Edition](yawmme)
 
@@ -68,7 +68,7 @@
 - [Priiloader használat](priiloader-usage)
 - [Ajánlott Homebrew](recommended-homebrew)
 - [Játék mentések átvitele](transfer-saves)
-- [Wii Backup Loader-ek](wii-loaders)
+- [Wii Backup Loaders](loaders)
 - [A SysCheck használata](syscheck)
 - [Wii témák útmutató](themes)
 

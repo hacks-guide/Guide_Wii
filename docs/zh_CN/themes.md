@@ -120,7 +120,7 @@ This guide is intended to be the last you will ever need when it comes to themin
 2. Extract the ThemeMii MOD `.zip` to a location on your PC.
 3. Launch the ThemeMii application.
 4. Go to `Tools` -> `Download Base App` -> `Version of your Wii Menu` -> `Region of your Wii Menu`.
-5. 将弹出对话框，要求您输入一个值来创建密钥。 根据提示输入相应的内容，它将创建用于解密从任天堂服务器上下载 Wii 菜单内容的密钥。
+5. 将弹出对话框，要求您输入一个值来创建密钥。根据提示输入相应的内容，它将创建用于解密从任天堂服务器上下载 Wii 菜单内容的密钥。
 6. A file selection box will ask you where to save the .app file. Save it to the `themes` folder on your SD card/USB device.
 
 ::::
@@ -149,13 +149,13 @@ This guide is intended to be the last you will ever need when it comes to themin
 
 ## RiiConnect24 主题页面
 
-选择您想安装的主题，然后按 A，稍等片刻以安装主题，然后按任意按钮回到 Wii 菜单。 希望主题安装成功。
+选择您想安装的主题，然后按 A，稍等片刻以安装主题，然后按任意按钮回到 Wii 菜单。希望主题安装成功。
 
 ### 需要
 
 - 一台 Wii
 - 将您保存的 .csm 文件放入 SD 卡或 U 盘上名为 <code>modthemes</code> 的文件夹中。
-- [WiiFlow Lite](wii-loaders#wiiflow-lite)
+- [WiiFlow Lite](loaders#wiiflow-lite)
 - A Linux/macOS/Windows PC with an Internet connection
 - [Rhapsodii Shima](https://gbatemp.net/threads/rhapsodii-shima-5-4.555062/)
 
@@ -172,7 +172,7 @@ This guide is intended to be the last you will ever need when it comes to themin
 
 - 一台 Wii
 - 将您保存的 .csm 文件放入 SD 卡或 U 盘上名为 <code>modthemes</code> 的文件夹中。
-- [USB Loader GX](wii-loaders#usb-loader-gx)
+- [USB Loader GX](loaders#usb-loader-gx)
 - A Linux/macOS/Windows PC with an Internet connection
 - A [theme](https://gbatemp.net/threads/dark-wii-usb-loader-gx-themes.584493/), this link contains an assortment of dark themes
 

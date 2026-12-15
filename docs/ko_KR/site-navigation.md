@@ -50,7 +50,7 @@
 - [Priiloader](priiloader)
 - [Recovery Mode](recovery-mode)
 - [HackMii 설치 프로그램 재시작](hackmii)
-- [Wii 낸드를 공장초기화로 복원](wii-factory-reset)
+- [Restoring The Wii NAND to Stock](factory-reset)
 - [Wii 메뉴 v4.3으로 업데이트](update)
 - [YAWM ModMii Edition](yawmme)
 
@@ -68,7 +68,7 @@
 - [Priiloader 사용법](priiloader-usage)
 - [추천 홈브류](recommended-homebrew)
 - [저장 게임 전송](transfer-saves)
-- [Wii 백업 로더](wii-loaders)
+- [Wii Backup Loaders](loaders)
 - [SysCheck 사용](syscheck)
 - [Wii 테마 가이드](themes)
 

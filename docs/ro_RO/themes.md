@@ -155,7 +155,7 @@ Unfortunately, because of the codebase difference between the original WiiFlow a
 
 - A modded Wii
 - An SD card or USB device
-- [WiiFlow Lite](wii-loaders#wiiflow-lite)
+- [WiiFlow Lite](loaders#wiiflow-lite)
 - Some themes have different links for different regions, so pick the one corresponding to your Wii's region.
 - [Rhapsodii Shima](https://gbatemp.net/threads/rhapsodii-shima-5-4.555062/)
 
@@ -172,7 +172,7 @@ Unfortunately, because of the codebase difference between the original WiiFlow a
 
 - A modded Wii
 - An SD card or USB device
-- [USB Loader GX](wii-loaders#usb-loader-gx)
+- [USB Loader GX](loaders#usb-loader-gx)
 - Some themes have different links for different regions, so pick the one corresponding to your Wii's region.
 - A [theme](https://gbatemp.net/threads/dark-wii-usb-loader-gx-themes.584493/), this link contains an assortment of dark themes
 

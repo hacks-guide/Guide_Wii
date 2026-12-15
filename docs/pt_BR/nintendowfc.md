@@ -90,7 +90,7 @@ Há um metodo fácil para patchear seus jogos utilizando o Wiimmfi que pode ser 
 #### Requirements
 
 - Competições no Mario Kart Wii
-- [USB Loader GX or WiiFlow Lite](wii-loaders)
+- [USB Loader GX or WiiFlow Lite](loaders)
 
 #### Instructions
 

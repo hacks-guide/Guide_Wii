@@ -155,7 +155,7 @@ Purtroppo, a causa delle differenze di codice tra il WiiFlow originale e il più
 
 - Una console Wii modificata
 - Una scheda SD o un'unità USB
-- [WiiFlow Lite](wii-loaders#wiiflow-lite)
+- [WiiFlow Lite](loaders#wiiflow-lite)
 - Un PC con Windows/macOS/Linux connesso a Internet
 - [Rhapsodii Shima](https://gbatemp.net/threads/rhapsodii-shima-5-4.555062/)
 
@@ -172,7 +172,7 @@ Purtroppo, a causa delle differenze di codice tra il WiiFlow originale e il più
 
 - Una console Wii modificata
 - Una scheda SD o un'unità USB
-- [USB Loader GX](wii-loaders#usb-loader-gx)
+- [USB Loader GX](loaders#usb-loader-gx)
 - Un PC con Windows/macOS/Linux connesso a Internet
 - Un [tema](https://gbatemp.net/threads/dark-wii-usb-loader-gx-themes.584493/), questo link contiene un paio di temi scuri
 

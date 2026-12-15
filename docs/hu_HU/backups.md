@@ -247,7 +247,7 @@ Ha már vannak játékok a meghajtón, és a TinyWiiBackupManager kéri az útvo
 
 Ha a cIOS beállított, akkor használhatod az USB Loader GX-et vagy WiiFlow-t, hogy játsz Wii játékokat az USB drive-odról vagy SD kártyádról. Továbbá használhatod a Nintendont-ot arra, hogy GameCube játékokkal játsz az USB drive-odról vagy az SD kártyádról.\*\*
 
-[A Nintendont útmutató megtekintése](nintendont){.btn .btn-solid} [Wii Loaderek útmutató megtekintése](wii-loaders){.btn .btn-solid}
+[View the Nintendont Guide](nintendont){.btn .btn-solid} [View the Wii Loaders Guide](loaders){.btn .btn-solid}
 
 :::
 

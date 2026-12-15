@@ -136,7 +136,7 @@ This guide instructs you on how to install the Homebrew Channel, which is where 
 
 ::: warning
 
-虽然在 Wii mini 上安装 BootMii 是可能的，但您需要焊接 SD 卡槽。 这需要使用特殊工具打开 Wii mini，因此不推荐这样做。
+虽然在 Wii mini 上安装 BootMii 是可能的，但您需要焊接 SD 卡槽。这需要使用特殊工具打开 Wii mini，因此不推荐这样做。
 
 :::
 

@@ -50,7 +50,7 @@
 - [Priiloader](priiloader)
 - [Recovery Mode](recovery-mode)
 - [Rieseguire l'HackMii Installer](hackmii)
-- [Riportare la NAND all'originale](wii-factory-reset)
+- [Riportare la NAND all'originale](factory-reset)
 - [Aggiornare il menu Wii alla v4.3](update)
 - [YAWM ModMii Edition](yawmme)
 
@@ -68,7 +68,7 @@
 - [Come usare Priiloader](priiloader-usage)
 - [Homebrew consigliati](recommended-homebrew)
 - [Trasferire i dati di salvataggio](transfer-saves)
-- [Loader dei backup Wii](wii-loaders)
+- [Loader dei backup Wii](loaders)
 - [Come usare SysCheck](syscheck)
 - [Guida ai temi Wii](themes)
 

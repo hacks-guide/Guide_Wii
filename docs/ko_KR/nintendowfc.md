@@ -90,7 +90,7 @@ USB Loader GX 또는 WiiFlow Lite의 최신 버전에서 게임 백업을 자동
 #### 요구 사항
 
 - 인터넷 연결이 가능한 Wii
-- [USB Loader GX 또는 WiiFlow Lite](wii-loaders)
+- [USB Loader GX or WiiFlow Lite](loaders)
 
 #### 지침
 

@@ -58,7 +58,7 @@ Questo sito ospita guide aggiuntive che ti aiuteranno a personalizzare la tua co
 - [Installare WAD tramite YAWMME](yawmme)
 - [Eseguire il dump dei dischi di gioco per crearne dei backup](dump-games)
 - [Gestire i backup dei giochi](backups)
-- [Avviare i backup dei giochi Wii](wii-loaders)
+- [Avviare i backup dei giochi Wii](loaders)
 - [Creare un collegamento di un gioco Wii dal backup](wiigsc)
 - [Modificare la console con dei temi](themes)
 

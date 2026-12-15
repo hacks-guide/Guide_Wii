@@ -54,7 +54,7 @@ Do NOT use any of the MAC address examples shown in this guide, as they will sim
 11. Copy the `private` folder and the `boot.elf` file from the LetterBomb `.zip` to the root of your SD card.
 
 12. 取出 SD 卡并将其插入 Wii 中。
-    - 必须将 SD 卡插入 Wii 前面的 SD 卡槽中。 使用插入到 Wii USB 接口的 USB 读卡器是无效的。
+    - 必须将 SD 卡插入 Wii 前面的 SD 卡槽中。使用插入到 Wii USB 接口的 USB 读卡器是无效的。
 
 13. 取出 SD 卡并将其插入 Wii 中。
 
@@ -64,7 +64,7 @@ Do NOT use any of the MAC address examples shown in this guide, as they will sim
     - 请确保 Wii 的日期正确，否则您可能找不到信。
     - In some cases, you may need to check the messages for tomorrow or yesterday for the letter to show up.
     - If you don't see the red letter, check if any errors appear in the SD card section of `Data Management`. 如果有任何问题，可能是由于 SD 卡格式或 Wii 的 SD 卡槽出现问题。
-    - 如果 Wii 在点击信后卡住，可能是在下载时选择了错误的区域。 重新进行第 2 步，并选择正确的区域。
+    - 如果 Wii 在点击信后卡住，可能是在下载时选择了错误的区域。重新进行第 2 步，并选择正确的区域。
     - If all is correct and there is freezing, keep on trying until it works.
 
 16. If the exploit was successful, your device will have loaded the HackMii Installer.

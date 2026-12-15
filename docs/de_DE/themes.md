@@ -155,7 +155,7 @@ Unfortunately, because of the codebase difference between the original WiiFlow a
 
 - Wii Themer
 - https://drive.google.com/drive/folders/1K1WQe36bGibsF4ZlAxZKU6ngNpjUnh5i
-- [WiiFlow Lite](wii-loaders#wiiflow-lite)
+- [WiiFlow Lite](loaders#wiiflow-lite)
 - Solltest du hinsichtlich dieses Tutorials Hilfe benötigen, trete bitte dem <a href="https://discord.gg/rc24">RiiConnect24 Discord-Server</a> bei (empfohlen), oder kontaktiere uns <a href="mailto:support@riiconnect24.net">per E-Mail unter support@riiconnect24.net</a>.
 - [Rhapsodii Shima](https://gbatemp.net/threads/rhapsodii-shima-5-4.555062/)
 
@@ -172,7 +172,7 @@ Unfortunately, because of the codebase difference between the original WiiFlow a
 
 - Wii Themer
 - https://drive.google.com/drive/folders/1K1WQe36bGibsF4ZlAxZKU6ngNpjUnh5i
-- [USB Loader GX](wii-loaders#usb-loader-gx)
+- [USB Loader GX](loaders#usb-loader-gx)
 - Solltest du hinsichtlich dieses Tutorials Hilfe benötigen, trete bitte dem <a href="https://discord.gg/rc24">RiiConnect24 Discord-Server</a> bei (empfohlen), oder kontaktiere uns <a href="mailto:support@riiconnect24.net">per E-Mail unter support@riiconnect24.net</a>.
 - A [theme](https://gbatemp.net/threads/dark-wii-usb-loader-gx-themes.584493/), this link contains an assortment of dark themes
 

@@ -54,7 +54,7 @@
 - [Priiloader](priiloader)
 - [Recovery Mode](recovery-mode)
 - [Relancer l'installateur HackMii](hackmii)
-- [Restoring The Wii NAND to Stock](wii-factory-reset)
+- [Restoring The Wii NAND to Stock](factory-reset)
 - [Mise à jour du menu Wii vers la v4.3](update)
 - YAWM ModMii Edition
 
@@ -73,7 +73,7 @@
 - [Priiloader Usage](priiloader-usage)
 - [Homebrew recommandés](recommended-homebrew)
 - [Transferring Save Games](transfer-saves)
-- [Wii Backup Loaders](wii-loaders)
+- [Wii Backup Loaders](loaders)
 - [Performing a SysCheck](syscheck)
 - Installing Wii Menu Themes on vWii
 

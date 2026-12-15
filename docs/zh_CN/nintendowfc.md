@@ -50,7 +50,7 @@ A method for Wiimmfi patching which runs on retail game discs automatically thro
 
 #### 步骤
 
-1. Hold the RESET button while turning on your Wii. 如果使用 Wii Mini，插入 USB 键盘并在打开时按住 Esc。 如果使用 Wii Mini，插入 USB 键盘并在打开时按住 Esc。
+1. Hold the RESET button while turning on your Wii. 如果使用 Wii Mini，插入 USB 键盘并在打开时按住 Esc。如果使用 Wii Mini，插入 USB 键盘并在打开时按住 Esc。
 
 2. 你应该会看到 Priiloader 菜单。
 
@@ -60,8 +60,7 @@ A method for Wiimmfi patching which runs on retail game discs automatically thro
 
    ::: info
 
-   如果您使用 U 盘安装 Priiloader，请确保没有同时插入 SD 卡。
-   这将导致 Priiloader 找不到 hacks_hash.ini 文件。
+   如果您使用 U 盘安装 Priiloader，请确保没有同时插入 SD 卡。这将导致 Priiloader 找不到 hacks_hash.ini 文件。
 
    :::
 
@@ -90,7 +89,7 @@ A method for Wiimmfi patching which runs on retail game discs, but must be manua
 #### 需要
 
 - 步骤（适用于 Wii）
-- [USB Loader GX or WiiFlow Lite](wii-loaders)
+- [USB Loader GX or WiiFlow Lite](loaders)
 
 #### 步骤
 
@@ -168,7 +167,7 @@ A method for Wiimmfi patching which runs on retail game discs, but must be manua
 
 4. Go back twice to `Internet`, and press `User Agreements`. 确认您要使用 WC24 和 shop channel
 
-5. 应该显示 Wiimmfi patcher 页面。 如果没有显示出来，而是仍然看到默认的许可协议，那么您的路由器可能不兼容这种方法。
+5. 应该显示 Wiimmfi patcher 页面。如果没有显示出来，而是仍然看到默认的许可协议，那么您的路由器可能不兼容这种方法。
 
 6. The Wiimmfi patcher should begin. Be patient, as Flashhax can be very unreliable - it may take several tries to get right.
 

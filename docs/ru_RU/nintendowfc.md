@@ -90,7 +90,7 @@ There's an easy method to patch games to use Wiimmfi that can be used whether or
 #### Требования
 
 - Mario Kart Wii Competitions
-- [USB Loader GX or WiiFlow Lite](wii-loaders)
+- [USB Loader GX or WiiFlow Lite](loaders)
 
 #### Инструкции
 

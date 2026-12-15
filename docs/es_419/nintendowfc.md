@@ -90,7 +90,7 @@ If you are already using USB Loader GX, try updating it to the most recent versi
 #### Requisitos
 
 - Wii
-- [USB Loader GX or WiiFlow Lite](wii-loaders)
+- [USB Loader GX or WiiFlow Lite](loaders)
 
 #### Instrucciones
 

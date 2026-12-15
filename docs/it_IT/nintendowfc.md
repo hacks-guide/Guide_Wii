@@ -90,7 +90,7 @@ Un metodo per la patch di Wiimmfi che viene eseguito automaticamente sui backup 
 #### Requisiti
 
 - Una console Wii connessa a Internet
-- [USB Loader GX o WiiFlow Lite](wii-loaders)
+- [USB Loader GX o WiiFlow Lite](loaders)
 
 #### Istruzioni
 

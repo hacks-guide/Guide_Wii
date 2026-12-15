@@ -90,7 +90,7 @@ A method for Wiimmfi patching which automatically patches game backups in the la
 #### Requirements
 
 - Una copia digital de tu juego, en formato WBFS, ISO, cISO, o cualquier otro soportado por la Wii.
-- [USB Loader GX or WiiFlow Lite](wii-loaders)
+- [USB Loader GX or WiiFlow Lite](loaders)
 
 #### Instructions
 

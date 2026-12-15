@@ -155,7 +155,7 @@
 
 - 개조된 Wii
 - SD 카드 또는 USB 장치
-- [WiiFlow Lite](wii-loaders#wiiflow-lite)
+- [WiiFlow Lite](loaders#wiiflow-lite)
 - 인터넷 연결이 가능한 리눅스/맥OS/윈도우 PC
 - [Rhapsodii Shima](https://gbatemp.net/threads/rhapsodii-shima-5-4.555062/)
 
@@ -172,7 +172,7 @@
 
 - 개조된 Wii
 - SD 카드 또는 USB 장치
-- [USB Loader GX](wii-loaders#usb-loader-gx)
+- [USB Loader GX](loaders#usb-loader-gx)
 - 인터넷 연결이 가능한 리눅스/맥OS/윈도우 PC
 - [테마](https://gbatemp.net/threads/dark-wii-usb-loader-gx-themes.584493/) 이 링크에는 다양한 어두운 테마가 포함되어 있습니다.
 

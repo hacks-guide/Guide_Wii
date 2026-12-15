@@ -90,7 +90,7 @@ Egy módszer a Wiimmfi patcheléshez, amely automatikusan foltozza a játék má
 #### Követelmények
 
 - Egy internetkapcsolattal rendelkező Wii
-- [USB Loader GX vagy WiiFlow Lite](wii-loaders)
+- [USB Loader GX or WiiFlow Lite](loaders)
 
 #### Lépések
 

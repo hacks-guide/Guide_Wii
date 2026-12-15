@@ -109,7 +109,7 @@ Please read the below information before proceeding further.
 
 - After the completion of this guide, two files will have been created on the root of your SD Card: `nand.bin` and `keys.bin`. `nand.bin` is a backup of your console's internal memory, while `keys.bin` are your console's keys.
 
-- 如果您的 BootMii 安裝於 boot2 當中，則需要通過重新啟動主機來啟動 BootMii。 如果是這種情況，請跳過步驟1和2。
+- 如果您的 BootMii 安裝於 boot2 當中，則需要通過重新啟動主機來啟動 BootMii。如果是這種情況，請跳過步驟1和2。
 
 - You must use the buttons on your console or a GameCube controller plugged into port 1 to navigate BootMii. To navigate with a GameCube controller, click left/right on the +Control Pad to move, and press A to select. To navigate with your console buttons, press `POWER` to move right, and press `RESET` to select.
 
@@ -160,7 +160,7 @@ Please read the below information before proceeding further.
 
    ![](/images/bootmii/BootMii_Backup.png)
 
-7. NAND 備份將開始。 您將在螢幕上看到進度。
+7. NAND 備份將開始。您將在螢幕上看到進度。
 
    - "Bad Blocks" are normal, and mostly originate from the factory due to NAND binning. Don't worry when you see some on a NAND backup. Don't worry when you see some on a NAND backup.
 
