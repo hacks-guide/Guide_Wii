@@ -75,8 +75,8 @@ The below table uses the following color coding for possible solutions:
 | 🟩 OR 🟦<br>[Banner brick (cannot access Wii menu)](#banner-brick) | You see a black screen after pressing `A` to start on the Health and Safety screen. This happened after installing a WAD. |
 | 🟩 OR 🟦<br>[Mail brick](#mail-brick) | You see a black screen after pressing `A` to start on the Health and Safety screen. This happened at random, BUT you can access Maintenance Mode by holding `+` and `-` on the Health and Safety screen, after which it should start automatically. |
 | 🟦<br>[Theme brick](#theme-brick) | You see a black screen after pressing `A` to start on the Health and Safety screen. This happened after installing a theme. |
-| 🟦<br>[Wii Menu/Opera brick](#wii-menuopera-brick) | Wii starts, but you instantly see an error that resembles the Opera web browser. |
-| 🟨<br>[Error 003](#koreankiierror-003-brick) | Wii starts, and you see the message `Error:003 unauthorized device has been detected.` |
+| 🟦<br>[Wii Menu/Opera brick](#wii-menu-and-opera-brick) | Wii starts, but you instantly see an error that resembles the Opera web browser. |
+| 🟨<br>[Error 003](#koreankii-and-error-003-brick) | Wii starts, and you see the message `Error:003 unauthorized device has been detected.` |
 | 🟨<br>[IOS brick](#ios-brick) | Wii starts, and nothing happens; console remains on a black screen. BootMii as boot2 is accessible. |
 | 🟥<br>[Wi-Fi brick](#wi-fi-brick) | Wii starts, and nothing happens; console remains on a black screen. Wii can be powered on with a Wiimote and Recovery Mode can be accessed. BootMii as boot2 is inaccessible. **Common on Wii mini after installing wrong IOS**. |
 | 🟥<br>[Low-level brick](#low-level-brick) | Wii starts, and nothing happens; console remains on a black screen. The console cannot be powered on with a Wiimote. Recovery mode cannot be accessed. BootMii as boot2 is inaccessible. |
@@ -178,7 +178,7 @@ To resolve this issue, open HBC through Priiloader or BootMii as boot2 and acces
 
 :::
 
-### Wii Menu/Opera brick
+### Wii Menu and Opera brick
 
 ::: details
 
@@ -204,7 +204,7 @@ Alternatively, [Recovery Mode](recovery-mode) can be used to attempt a fix.
 
 :::
 
-### KoreanKii/Error 003 Brick
+### KoreanKii and Error 003 Brick
 
 ::: details
 
