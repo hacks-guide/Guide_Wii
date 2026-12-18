@@ -52,13 +52,13 @@ If you receive this error, your Internet or DNS server is having issues. Try aga
 
 #### FORE000006
 
-If you receive error FORE000006, your Wii's clock is likely set incorrectly. See [the RTC clock update guide](wiiconnect24#updating-rtc-clock) for instructions on how to properly sync it. If you continue to recieve this error, remove the Wii's clock battery (located on the bottom of the system behind a screw) for an hour and reinsert it. Then, set the Wii's clock to the correct time.
+If you receive error FORE000006, your Wii's clock is likely set incorrectly. See [the RTC clock update guide](wiiconnect24#updating-rtc-clock) for instructions on how to properly sync it. If you continue to receive this error, remove the Wii's clock battery (located on the bottom of the system behind a screw) for an hour and reinsert it. Then, set the Wii's clock to the correct time.
 
 ## Storage Device FAQ
 
 ::: danger
 
-Flash drives are NOT recommended to be used on a Wii if possible because of their unpredicability and potential to become corrupt on the console. Using a USB flash drive may result in the following behavior:
+Flash drives are NOT recommended to be used on a Wii if possible because of their unpredictability and potential to become corrupt on the console. Using a USB flash drive may result in the following behavior:
 
 * Game backups failing to load
 * UI glitches in homebrew apps

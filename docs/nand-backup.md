@@ -4,7 +4,7 @@ outline: false
 
 # Creating a NAND Backup (Wii)
 
-In order to protect your Wii from permanant bricks, this guide will instruct you on how to create a NAND backup. Most users will want to select **nanddumper@ios**, with **BootMii** as a backup option for users that can use an SD card.
+In order to protect your Wii from permanent bricks, this guide will instruct you on how to create a NAND backup. Most users will want to select **nanddumper@ios**, with **BootMii** as a backup option for users that can use an SD card.
 
 ::: details Importing NAND Backup to Dolphin Emulator
 

@@ -99,7 +99,7 @@ Note: When installing homebrew applications on your SD Card or USB drive, your f
 
 ### Autobooting
 
-If you were able to install BootMii as boot2, but don't want to load the BootMii screen every time you turn on the Wii, you have the option of setting it to autoboot to the system menu. This will restore your console behavior to booting to the system menu instaed of to BootMii.
+If you were able to install BootMii as boot2, but don't want to load the BootMii screen every time you turn on the Wii, you have the option of setting it to autoboot to the system menu. This will restore your console behavior to booting to the system menu instead of to BootMii.
 
 1. Open `SD:/bootmii/bootmii.ini` with a text editor.
 1. Change `#AUTOBOOT=SYSMENU` to `AUTOBOOT=SYSMENU` by deleting the `#`.
