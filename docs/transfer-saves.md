@@ -4,12 +4,9 @@ outline: false
 
 # Transferring Game Saves
 
-This guide will explain how to transfer save games from the following to other mediums:
+This guide is a repository of information on how to transfer game saves to and from various mediums.
 
-* a Wii/Wii U (vWii)
-* Dolphin Emulator
-* GameCube memory cards
-* Emulated memory cards from Nintendont
+The first row of tabs corresponds to what you are transferring games from, and the second row of tabs corresponds to what you are transferring games to. Each combination has distinct instructions.
 
 ::::::: tabs id="from"
 
