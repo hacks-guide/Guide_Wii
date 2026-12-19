@@ -141,12 +141,6 @@ Keep in mind that you can only select one at a time, so you must repeat the last
 
 :::: tab To another Wii/vWii
 
-::: info
-
-All methods here assume you have the [latest Beta or Development version of Dolphin Emulator](https://dolphin-emu.org/download).
-
-:::
-
 ## Option I - Data Management
 
 ### What you need
@@ -198,12 +192,6 @@ Make sure you have installed [cIOS](cios) before following this!
 
 :::: tab To a GC MemCard
 
-::: info
-
-All methods here assume you have the [latest Beta or Development version of Dolphin Emulator](https://dolphin-emu.org/download).
-
-:::
-
 ### What you need
 
 * a Wii with GameCube ports and the Homebrew Channel installed
@@ -242,12 +230,6 @@ If Dolphin is set to use a `.raw` memory card, use `Tools > Memory Card Manager`
 <!-- From Dolphin Emulator to Nintendont -->
 
 :::: tab To Nintendont
-
-::: info
-
-All methods here assume you have the [latest Beta or Development version of Dolphin Emulator](https://dolphin-emu.org/download).
-
-:::
 
 ### Instructions
 
