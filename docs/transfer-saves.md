@@ -22,7 +22,7 @@ The first row of tabs corresponds to what you are transferring games from, and t
 
 ### What you need
 
-* an SD card formatted to FAT32/MS-DOS
+* An SD Card formatted to FAT32/MS-DOS
 
 ### Instructions
 
@@ -50,7 +50,7 @@ Make sure you have installed [cIOS](cios) before following this!
 ### What you need
 
 * The Homebrew Channel on both systems
-* an SD card or USB drive
+* An SD Card or USB drive
 * [SaveGame Manager GX](https://oscwii.org/library/app/SaveGame_Manager_GX)
 
 ### Instructions
@@ -86,8 +86,8 @@ If you have already done this, consider the **SaveGame Manager GX** method below
 
 ### What you need
 
-* [a NAND backup](bootmii)
-* Latest beta version of Dolphin Emulator
+* [A NAND Backup](nand-backup)
+* [Dolphin Emulator](https://dolphin-emu.org/download/)
 
 ### Instructions
 
@@ -107,8 +107,8 @@ Make sure you have installed [cIOS](cios) before following this!
 
 * The Homebrew Channel on your Wii/vWii
 * [SaveGame Manager GX](https://oscwii.org/library/app/SaveGame_Manager_GX)
-* an SD card or USB drive
-* Latest beta version of Dolphin Emulator
+* An SD Card or USB drive
+* [Dolphin Emulator](https://dolphin-emu.org/download/)
 
 ### Instructions
 
@@ -145,7 +145,7 @@ Keep in mind that you can only select one at a time, so you must repeat the last
 
 ### What you need
 
-* an SD card
+* An SD Card
 
 ### Instructions
 
@@ -171,7 +171,7 @@ Make sure you have installed [cIOS](cios) before following this!
 ### What you need
 
 * The Homebrew Channel on your Wii/vWii
-* an SD card or USB drive
+* An SD Card or USB drive
 * [SaveGame Manager GX](https://oscwii.org/library/app/SaveGame_Manager_GX)
 
 ### Instructions
@@ -195,7 +195,7 @@ Make sure you have installed [cIOS](cios) before following this!
 ### What you need
 
 * a Wii with GameCube ports and the Homebrew Channel installed
-* an SD card or USB drive
+* An SD Card or USB drive
 * [GCMM](https://oscwii.org/library/app/gcmm)
 
 ### Instructions
@@ -215,14 +215,22 @@ If Dolphin is set to use a `.raw` memory card, use `Tools > Memory Card Manager`
 1. Safely eject the SD/USB from your PC, then insert it into your Wii.
 1. Launch the Homebrew Channel, then launch GCMM.
 1. Select the device you have copied the `.gci` files to.
-   ![GCMM Select device](/images/homebrew/gcsaves/gcmm-select-device.jpg)
+
+    ![](/images/homebrew/gcsaves/gcmm-select-device.jpg)
+
 1. Press `+`/`X` to enter Restore mode.
-    ![GCMM Main menu](/images/homebrew/gcsaves/gcmm-menu.jpg)
+
+    ![](/images/homebrew/gcsaves/gcmm-menu.jpg)
+
 1. Select the slot that has your Memory card.
-    ![GCMM Select card slot](/images/homebrew/gcsaves/gcmm-mem-select.jpg)
+
+    ![](/images/homebrew/gcsaves/gcmm-mem-select.jpg)
+
 1. Select the save you would like to restore.
-    If you would like to restore all the saves in `MCBACKUP`, press `1`/`R`.
-    ![GCMM Restore menu](/images/homebrew/gcsaves/gcmm-restore-save.jpg)
+    * If you would like to restore all the saves in `MCBACKUP`, press `1`/`R`.
+  
+    ![](/images/homebrew/gcsaves/gcmm-restore-save.jpg)
+
 1. When restoration is complete, press any button to continue.
 
 ::::
@@ -258,15 +266,10 @@ If Dolphin is set to use a `.raw` memory card, use `Tools > Memory Card Manager`
 
 :::: tab To Dolphin
 
-::: warning
-
-All methods here require a Wii with GameCube ports.
-
-:::
-
 ### What you need
 
 * [GCMM](https://oscwii.org/library/app/gcmm)
+* A Wii with GameCube ports
 
 ### Instructions
 
@@ -306,15 +309,10 @@ All methods here require a Wii with GameCube ports.
 
 :::: tab To Nintendont
 
-::: warning
-
-All methods here require a Wii with GameCube ports.
-
-:::
-
 ### What you need
 
 * [GCMM](https://oscwii.org/library/app/gcmm)
+* A Wii with GameCube ports
 
 ### Instructions
 
@@ -338,7 +336,7 @@ All methods here require a Wii with GameCube ports.
 1. Insert your SD card/USB drive into your PC.
 1. Copy the `.raw` file inside `MCBACKUP` to the root of the device used for Nintendont and name it `ninmem.raw`.
     * If your games are Japanese, Nintendont will use `ninmemj.raw`, because Japanese games do not play very nicely when there are other region saves present.
-1. Launch Nintendont and set Memcard emulation to multi [ ? ]
+1. Launch Nintendont and set Memcard emulation to `multi [ ? ]`
 
 ::::
 
@@ -346,15 +344,9 @@ All methods here require a Wii with GameCube ports.
 
 :::: tab To a GC MemCard
 
-::: warning
-
-All methods here require a Wii with GameCube ports.
-
-:::
-
 ### What you need
 
-* a Wii
+* A Wii with GameCube ports
 
 ### Instructions
 
@@ -376,7 +368,7 @@ All methods here require a Wii with GameCube ports.
 
 :::::: tab From Nintendont
 
-::::: tabs id="to-4 "
+::::: tabs id="to-4"
 
 <!-- From Nintendont to Dolphin Emulator -->
 
@@ -384,7 +376,7 @@ All methods here require a Wii with GameCube ports.
 
 ### What you need
 
-* Latest beta or Development version of Dolphin Emulator
+* [Dolphin Emulator](https://dolphin-emu.org/download/)
 
 ### Instructions
 
