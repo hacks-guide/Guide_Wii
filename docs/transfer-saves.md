@@ -27,16 +27,16 @@ The first row of tabs corresponds to what you are transferring games from, and t
 ### Instructions
 
 1. Insert your SD card into your Wii/Wii U.
-1. In the Wii Menu, select **Wii Options** at the bottom left.
-1. Select **Data Management** (if on Wii), **Save Data**, then **Wii**.
-1. Select a save you would like to transfer, then select **Copy**.
-   * If the **Copy** button is greyed out, you will need to [install Priiloader](priiloader) to disable the copy protection.
+1. In the Wii Menu, select `Wii Options` at the bottom left.
+1. Select `Data Management` (if on Wii), `Save Data`, then `Wii`.
+1. Select a save you would like to transfer, then select `Copy`.
+   * If the `Copy` button is greyed out, you will need to [install Priiloader](priiloader) to disable the copy protection.
 1. Repeat the previous step for each save you would like to transfer.
 1. Once you are finished, put the SD card into your other Wii/Wii U.
-1. In the Wii Menu, select **Wii Options** at the bottom left.
-1. Select **Data Management** (if on Wii), **Save Data**, then **Wii**.
-1. Select the **SD Card** tab at the top right.
-1. Select one of the saves you have copied to your SD card, then select **Copy**.
+1. In the Wii Menu, select `Wii Options` at the bottom left.
+1. Select `Data Management` (if on Wii), `Save Data`, then `Wii`.
+1. Select the `SD Card` tab at the top right.
+1. Select one of the saves you have copied to your SD card, then select `Copy`.
 1. Repeat the previous step for each save you have copied to your SD card.
 
 ## Option II - SaveGame Manager GX
@@ -58,14 +58,14 @@ Make sure you have installed [cIOS](cios) before following this!
 1. Extract SaveGame Manager GX to the root of your SD card or USB drive, and put it into your source Wii/Wii U.
 1. Launch the Homebrew Channel, then launch SaveGame Manager GX.
 1. Ensure that the source is set to Wii.
-1. Find and select your save, then **Extract**, then **Default**.
+1. Find and select your save, then `Extract`, then `Default`.
    * Repeat this for the rest of the saves you would like to copy.
 1. Press the HOME button and exit SaveGame Manager GX.
 1. Put the SD card into the target Wii/Wii U.
 1. Create a new save file for each game. This is needed so that SaveGame Manager GX can overwrite it.
 1. Launch the Homebrew Channel, and launch SaveGame Manager GX.
 1. Ensure that the source is set to your SD or USB.
-1. Select each save you copied and click **Install**.
+1. Select each save you copied and click `Install`.
 
 ::::
 
@@ -113,7 +113,7 @@ Make sure you have installed [cIOS](cios) before following this!
 ### Instructions
 
 1. On your Wii/Wii U, launch the Homebrew Channel, then launch SaveGame Manager GX.
-1. Find and select the save you would like to transfer, select **Extract**, then select **Default**.
+1. Find and select the save you would like to transfer, select `Extract`, then select `Default`.
    * Repeat this for all the saves you would like to transfer.
 1. Once you have extracted all your save files, press HOME and exit SaveGame Manager GX.
 1. Insert your SD card or USB drive into your PC.
@@ -156,15 +156,15 @@ All methods here assume you have the [latest Beta or Development version of Dolp
 ### Instructions
 
 1. Open Dolphin Emulator.
-1. If you are exporting a select game's save, right-click the game inside the Dolphin window and select **Export Wii Save**.
+1. If you are exporting a select game's save, right-click the game inside the Dolphin window and select `Export Wii Save`.
    * If you are exporting all your Wii saves from Dolphin, select `Tools > Export All Wii Saves`.
 1. In the folder dialog that pops up, select your SD card. (Don't go inside any other folder!)
 1. Safely eject your SD card, then put it into your Wii/Wii U.
    * If on a Wii U, be sure to launch Wii Mode.
-1. Select the **Wii Options** button at the bottom left.
-1. Select **Data Management** (if on Wii), **Save Data**, then **Wii**.
-1. Go to the **SD Card** tab at the top right.
-1. Select each save that you would like to copy to your Wii/Wii U and select **Copy**.
+1. Select the `Wii Options` button at the bottom left.
+1. Select `Data Management` (if on Wii), `Save Data`, then `Wii`.
+1. Go to the `SD Card` tab at the top right.
+1. Select each save that you would like to copy to your Wii/Wii U and select `Copy`.
 
 ## Option II - SaveGame Manager GX
 
@@ -183,14 +183,14 @@ Make sure you have installed [cIOS](cios) before following this!
 ### Instructions
 
 1. Open Dolphin Emulator.
-1. If you are exporting a select game's save, right-click the game inside the Dolphin window and select **Export Wii Save**.
+1. If you are exporting a select game's save, right-click the game inside the Dolphin window and select `Export Wii Save`.
    * If you are exporting all your Wii saves from Dolphin, select `Tools > Export All Wii Saves`.
 1. In the folder dialog that pops up, select your SD card/USB drive. (Don't go inside any other folder!)
 1. Safely eject your SD card/USB drive, then put it into your Wii/Wii U.
    * If on a Wii U, be sure to launch Wii Mode.
 1. Launch the Homebrew Channel, then launch SaveGame Manager GX.
 1. Ensure that the source is set to your SD or USB.
-1. Select each save and click **Install**.
+1. Select each save and click `Install`.
 
 ::::
 
@@ -252,15 +252,15 @@ All methods here assume you have the [latest Beta or Development version of Dolp
 ### Instructions
 
 1. Open Dolphin Emulator and select `Tools > Memory Card Manager` from the main menu.
-1. Click the **Open** button next to Slot B.
+1. Select the `Open` button next to Slot B.
 1. Go to the `saves` folder on your SD card or USB drive, and select the `.raw` file named after the game's ID.
-   * If you do not already have a save on Nintendont, select **Create** and set the Card size to 251 blocks.
+   * If you do not already have a save on Nintendont, select `Create` and set the Card size to 251 blocks.
    * If you are using one memory card for all games, open the `ninmem.raw`/`ninmemj.raw` file on the root of your SD/USB.
 1. If Dolphin is storing your saves in a GCI folder (default):
-   * Click **Switch to B**.
-   * Click **Import**, and navigate to `<REGION>/Card A/`.
+   * Select `Switch to B`.
+   * Select `Import`, and navigate to `<REGION>/Card A/`.
    * Select the `.gci` file(s) you would like to import.
-   Otherwise, if Dolphin is storing your saves in a `.raw` file, simply select your saves on the left side and select **Copy to B**.
+   Otherwise, if Dolphin is storing your saves in a `.raw` file, simply select your saves on the left side and select `Copy to B`.
 
 ::::
 
