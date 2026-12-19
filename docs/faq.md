@@ -31,6 +31,11 @@ If you do not speak English well, please use a translator like [Google Translate
 
 :::
 
+### Contentbomb
+
+::: details After selecting yes to run the exploit, the console freezes
+* Your SD card could not be read. Please try again, if the issue proceeds, please use a different SD card or try another exploit.
+
 ### Wilbrand or Letterbomb
 
 ::: details The hacked letter does not appear in the Wii Message Board.
