@@ -101,7 +101,7 @@ Bricks are rare and preventable on Nintendo Wii consoles. They typically do not 
 Other things you should avoid to help prevent bricking your console are:
 
 * Restoring NAND backups from other consoles; this will **IMMEDIATELY** brick your system
-* Installing cIOS packs like DARKCORP, which needlessly overrite IOS slots and can break your console's functionality
+* Installing cIOS packs like DARKCORP, which needlessly overwrite IOS slots and can break your console's functionality
 * Installing updates intended for another region, modifying system files, or region changing your console unless you know **exactly** what you are doing
 * Installing IOS intended for a specific console onto another; this will also result in an **immediate** brick in the worst case scenarios
 
@@ -169,11 +169,11 @@ It does **NOT** work with development Wiis, including models:
 * RVT-002 (green frontplate)
 * RVT-005 (red frontplate)
 
-More information about compatability for specific supported consoles is below.
+More information about compatibility for specific supported consoles is below.
 
 :::
 
-::: details Compatability with Korean Wiis
+::: details Compatibility with Korean Wiis
 
 Korean Wiis are fully supported by the guide and can be modded via normal procedures. Korean Wiis can also be region changed; for example, changed from `4.3K` to `4.3U` so that the console behaves like a North American unit.
 
@@ -183,7 +183,7 @@ If you are attempting to region change a Korean Wii and are unsure of the exact 
 
 :::
 
-::: details Compatability with vWii (Wii U Wii Mode)
+::: details Compatibility with vWii (Wii U Wii Mode)
 
 Wii mode on Wii U (called vWii in the homebrew community) is fully supported by the guide, however we recommend that you set up Aroma beforehand if it has not already been done. Visit [wiiu.hacks.guide](https://wiiu.hacks.guide) to learn more.
 
@@ -195,7 +195,7 @@ Make sure to use IOS and homebrew that are designed specifically for vWii in ord
 
 :::
 
-::: details Compatability with Wii mini
+::: details Compatibility with Wii mini
 
 Wii Mini is fully supported by the guide and has compatibility with most existing homebrew.
 
