@@ -95,10 +95,7 @@ When navigating to Wii Settings, you get an error from the Opera web browser wit
 
 #### Cause
 
-A semibrick occurs when a different region Wii Menu or a different region custom theme is installed. As the Wii Settings menu is rendered using HTML pages with Opera, themes often replace these pages and put them in different directories; essentially leading to a `404 Not Found` error but in the form of a con**Description**
-
-<!--What does this pull request do? Why is it needed?-->
-sole brick.
+A semibrick occurs when a different region Wii Menu or a different region custom theme is installed. As the Wii Settings menu is rendered using HTML pages with Opera, themes often replace these pages and put them in different directories; essentially leading to a `404 Not Found` error but in the form of a console brick.
 
 ![](/images/bricks/semibrick.png)
 
