@@ -100,6 +100,25 @@ const themeConfig = {
 			},
 			sidebar_common
 		],
+		[`/contentbomb`]: [
+			{
+				text: localeData.guide,
+				items: [
+					{ text: localeData.pages["get-started"], link: `/get-started` },
+					{ text: localeData.pages["contentbomb" ], link: `/contentbomb` },
+					{ text: localeData.pages["hbc"], link: `/hbc` },
+					{ text: localeData.pages["nand-backup"], link: `/nand-backup` },
+					{ text: localeData.pages["priiloader"], link: `/priiloader` },
+					{ text: localeData.pages["cios"], link: `/cios` },
+					{ text: localeData.pages["multiple-options"] },
+					{ text: localeData.pages["osc"], link: `/osc` },
+					{ text: localeData.pages["wiiconnect24"], link: `/wiiconnect24` },
+					{ text: localeData.pages["nintendowfc"], link: `/nintendowfc` },
+					{ text: localeData.pages["recommended-homebrew"], link: `/recommended-homebrew` }
+				]
+			},
+			sidebar_common
+		],
 		[`/dump-games`]: [
 			{
 				text: localeData.guide,

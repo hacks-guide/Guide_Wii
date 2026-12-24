@@ -4,7 +4,17 @@ Wilbrand is an exploit for the Wii that is triggered using the Wii Message Board
 
 ::: info
 
-For instructions on how to format your SD card correctly, please see [this guide](https://wiki.hacks.guide/wiki/Formatting_an_SD_card). It is highly recommended to check it due to problems with formatting as FAT32.
+ℹ️ **New Exploit Notification**
+
+A new exploit was discovered recently for the original Wii console called [Contentbomb](contentbomb), and is now the primary recommended exploit for SD card users over [Wilbrand](wilbrand). It is faster, requires no unique console information, and can be used on any console from version 2.0-4.3 on any region.
+
+This notice is temporary while users transition from using Wilbrand to Contentbomb, and will be removed in March 2027.
+
+:::
+
+::: info
+
+For instructions on how to format your SD card correctly, please see [this guide](https://wiki.hacks.guide/wiki/Formatting_an_SD_card). If you have problems formatting as FAT32, it is highly recommended that you check it.
 
 SD cards larger than 2GB will not work on Wii Menu versions before 4.0.
 

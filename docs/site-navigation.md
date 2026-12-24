@@ -27,6 +27,7 @@
 **Modding 101 - Exploits**
 
 * [BlueBomb](bluebomb)
+* [Contentbomb](contentbomb)
 * [FlashHax](flashhax)
 * [Legacy Exploits](legacy-exploits)
 * [LetterBomb](letterbomb)
