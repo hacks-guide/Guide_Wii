@@ -8,7 +8,7 @@ Wilbrand is an exploit for the Wii that is triggered using the Wii Message Board
 
 A new exploit was discovered recently for the original Wii console called [Contentbomb](contentbomb), and is now the primary recommended exploit for SD card users over [Wilbrand](wilbrand). It is faster, requires no unique console information, and can be used on any console from version 2.0-4.3 on any region.
 
-This notice is temporary while users transition from using Wilbrand to Contentbomb, and will be removed in March 2027.
+This notice is temporary while users transition from using Wilbrand to Contentbomb, and will be removed in June 2027.
 
 :::
 
