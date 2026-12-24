@@ -30,7 +30,7 @@ The first row of tabs corresponds to what you are transferring games from, and t
 1. In the Wii Menu, select `Wii Options` at the bottom left.
 1. Select `Data Management` (if on Wii), `Save Data`, then `Wii`.
 1. Select a save you would like to transfer, then select `Copy`.
-   * If the `Copy` button is greyed out, you will need to [install Priiloader](priiloader) to disable the copy protection.
+   * If the `Copy` button is greyed out, you will need to [install Priiloader](priiloader) and enable its `Remove NoCopy Save File Protection` hack in order to disable copy protection.
 1. Repeat the previous step for each save you would like to transfer.
 1. Once you are finished, put the SD card into your other Wii/Wii U.
 1. In the Wii Menu, select `Wii Options` at the bottom left.
