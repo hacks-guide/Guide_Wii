@@ -124,15 +124,17 @@ You can also use the [BootMii Config Editor](https://oscwii.org/library/app/Boot
 
 ::::
 
-:::: tab Wii mini
+:::: tab vWii/Wii mini
 
-## Homebrew Channel Installation for Wii mini
+## Homebrew Channel Installation for vWii and Wii mini
 
 This guide instructs you on how to install the Homebrew Channel, which is where you will go to launch homebrew applications.
 
 ::: warning
 
 While it is possible to install BootMii on a Wii mini, you will need to solder an SD card slot. That requires opening up your Wii mini and using special tools, so it is not recommended.
+
+BootMii should not be installed on a Wii U.
 
 :::
 
@@ -152,7 +154,7 @@ While it is possible to install BootMii on a Wii mini, you will need to solder a
 
     ![](/images/hackmii/hbc_install.png)
 
-1. Once it is completed, select `Continue`
+1. Once it is completed, select `Continue`.
 
     ![](/images/hackmii/hbc_install_ok.png)
 

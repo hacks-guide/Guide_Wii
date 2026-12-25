@@ -1,6 +1,6 @@
 # Contentbomb
 
-Contentbomb is an exploit for the Wii that is triggered using the SD Card Channel Management menu. It is compatible with Wii menu versions 2.0 through 4.3 in all regions, and can be triggered using a single universal binary for all version/region combinations.
+Contentbomb is an exploit for the Wii that is triggered using the SD Card Channel Management menu. It is compatible with Wii menu versions 2.0 through 4.3 in all regions, and can be triggered using a single universal binary for all version/region combinations. Contentbomb additionally supports all versions of the vWii menu.
 
 This exploit can also be used to mod several consoles at once using the same files, as it requires no console unique information to execute.
 
@@ -22,7 +22,7 @@ For a much more detailed technical breakdown, see Layle's [first](https://layle.
 
 ## Requirements
 
-* A Wii with an SD card slot, on version 2.0 or newer
+* A Wii or vWii on a supported version
 * An SD card [formatted to FAT32/MS-DOS](https://wiki.hacks.guide/wiki/Formatting_an_SD_card)
 * The latest version of [Contentbomb](https://github.com/ioncodes/wii-exploits/releases/tag/latest)
 
@@ -38,6 +38,12 @@ For a much more detailed technical breakdown, see Layle's [first](https://layle.
     * If your SD card has existing data, there is no need to move it. Simply merge the contents of the `.zip` onto the SD card.
 
 ### Section II - Launching the Exploit
+
+::: tip
+
+If you are on vWii, skip Step 3. vWii does not allow you to enter Wii Settings on the stock menu.
+
+:::
 
 1. Insert your SD card into your console.
     * The SD card must be inserted in the SD card slot located in the front of the Wii. Using a USB to SD adapter plugged into the Wii's USB port will not work.

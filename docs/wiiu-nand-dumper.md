@@ -1,10 +1,10 @@
 # Creating a NAND Backup (Wii U)
 
-In order to protect your Wii U from permanent bricks, this guide will instruct you on how to create a NAND backup.
+This guide instructs you on how to create a NAND backup for the Wii U (whole console, not just vWii).
 
 ::: tip
 
-If you have already exploited your Wii U and created a NAND dump, proceed to [Installing the Homebrew Channel](vwii-homebrew-channel).
+If you are attempting to mod the vWii and have already created a full Wii U NAND backup, proceed to [Installing the Homebrew Channel on vWii](vwii-homebrew-channel).
 
 :::
 
@@ -102,15 +102,6 @@ Ensure that your Wii U has Internet access for this step to ensure the exploit c
 
     ![](/images/vwii/nand-backup/backup-result.png)
 
-1. Delete the files from your SD card to free up space.
-1. Take the SD card out of your computer and plug it into your Wii U console.
-
 ---
 
-::: tip
-
-**Now that you have a NAND backup saved, you can begin installing the Homebrew Channel onto the vWii Menu.**
-
-[Continue to HBC Installation →](vwii-homebrew-channel){.btn .btn-solid}
-
-:::
+[← Return to Site Navigation](site-navigation){.btn .btn-solid}
