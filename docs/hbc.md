@@ -84,15 +84,15 @@ Note: When installing homebrew applications on your SD Card or USB drive, your f
 
 ```shell
 💾 SD Card or USB Drive
-| ╸📁 apps
-    | ╸📁 AppName1
-        | ╸📄 boot.dol
-        | ╸📄 meta.xml
-        | ╸📄 icon.png
-    | ╸📁 AppName2
-        | ╸📄 boot.dol
-        | ╸📄 meta.xml
-        | ╸📄 icon.png
+ ┗ 📁 apps
+   ┣ 📁 AppName1
+   ┃ ┣ 📄 boot.dol
+   ┃ ┣ 📄 meta.xml
+   ┃ ┗ 📄 icon.png
+   ┗ 📁 AppName2
+     ┣ 📄 boot.dol
+     ┣ 📄 meta.xml
+     ┗ 📄 icon.png
 ```
 
 `AppName1` and `AppName2` are placeholder names. Do not nest multiple `apps` folders inside the `apps` folder itself.
@@ -170,15 +170,15 @@ Note: When installing homebrew applications on your USB drive, your folder struc
 
 ```shell
 💾 USB Drive
-| ╸📁 apps
-    | ╸📁 AppName1
-        | ╸📄 boot.dol
-        | ╸📄 meta.xml
-        | ╸📄 icon.png
-    | ╸📁 AppName2
-        | ╸📄 boot.dol
-        | ╸📄 meta.xml
-        | ╸📄 icon.png
+ ┗ 📁 apps
+   ┣ 📁 AppName1
+   ┃ ┣ 📄 boot.dol
+   ┃ ┣ 📄 meta.xml
+   ┃ ┗ 📄 icon.png
+   ┗ 📁 AppName2
+     ┣ 📄 boot.dol
+     ┣ 📄 meta.xml
+     ┗ 📄 icon.png
 ```
 
 `AppName1` and `AppName2` are placeholder names. Do not nest multiple `apps` folders inside the `apps` folder itself.
