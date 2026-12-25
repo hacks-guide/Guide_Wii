@@ -376,6 +376,16 @@ const themeConfig = {
 			},
 			sidebar_common
 		],
+		[`/transfer-saves`]: [
+			{
+				text: localeData.guide,
+				items: [
+					{ text: localeData.pages["get-started"], link: `/get-started` },
+					{ text: localeData.pages["transfer-saves"], link: `/transfer-saves` },
+				]
+			},
+			sidebar_common
+		],
 		[`/update`]: [
 			{
 				text: localeData.guide,
