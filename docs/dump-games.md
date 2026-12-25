@@ -107,6 +107,6 @@ Wii Family Editions, Wii minis, and the Wii U's vWii are not capable of dumping 
 
 **Return to the site index, or continue to Managing Wii and GameCube Backups to shrink your output dump and manage your games.**
 
-[← Return to Site Navigation](site-navigation){.btn .btn-solid} [Continue to Managing Wii and GameCube Backups →](backups#using-tinywiibackupmanager){.btn .btn-solid}
+[← Return to Site Navigation](site-navigation){.btn .btn-solid} [Continue to Managing Wii and GameCube Backups →](backups){.btn .btn-solid}
 
 :::
