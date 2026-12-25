@@ -27,6 +27,7 @@
 **Modding 101 - Exploits**
 
 * [BlueBomb](bluebomb)
+* [Contentbomb](contentbomb)
 * [FlashHax](flashhax)
 * [Legacy Exploits](legacy-exploits)
 * [LetterBomb](letterbomb)
@@ -43,7 +44,7 @@
 * [Brick Overview](bricks)
 * [Brick Prevention](bricks#brick-prevention)
 * [cIOS](cios)
-* [Creating a NAND Backup (Wii)](nand-backup)
+* [Creating a NAND Backup (Wii and vWii)](nand-backup)
 * [Homebrew Channel](hbc)
 * [ModMii](modmii)
 * [Open Shop Channel](osc)

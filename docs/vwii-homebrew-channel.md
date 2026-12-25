@@ -10,9 +10,9 @@ You can use the same SD Card that you initially used to mod your Wii U for this 
 
 ::: warning
 
-If you haven't already, make sure you created a [NAND backup](https://wiiu.hacks.guide/aroma/nand-backup) and have the [Aroma Environment](https://aroma.foryour.cafe/) installed on your Wii U.
+If you haven't already, make sure you created a [Wii U NAND backup](wiiu-nand-dumper) and have the [Aroma Environment](https://aroma.foryour.cafe/) installed on your Wii U.
 
-If you do not have Aroma installed, proceed to [Installing Aroma](https://wiiu.hacks.guide/aroma/getting-started) or [Modding the vWii without modding the Wii U side](wiiu-nand-dumper).
+If you do not have Aroma installed, proceed to [Installing Aroma](https://wiiu.hacks.guide/aroma/getting-started) or, if you don't want to install Aroma, [Contentbomb](contentbomb).
 
 :::
 
@@ -54,23 +54,23 @@ If you get any errors like FSOpenfile failed, FSGetMountSource failed, or SD Mou
 
 :::
 
-If you DO NOT have [PayloadLoader installed](https://wiiu.hacks.guide/aroma/installing-payloadloader.html), you will need to utilize the browser exploit to launch into the Aroma environment. For users that would like to forego fully modding their Wii U, follow these steps.
+If you DO NOT have [PayloadLoader installed](https://wiiu.hacks.guide/aroma/installing-payloadloader.html), you will need to utilize the browser exploit to launch into the Aroma environment.
 
 1. Launch the Internet Browser and navigate to the website `wiiuexploit.xyz`.
 
     ![](/images/vwii/exploit/browser-exploit.png)
 
-1. Click on `Run Exploit!` and hold the X button until you see the EnvironmentLoader. Once you are inside the EnvironmentLoader, select `aroma` to launch the Aroma environment.
+2. Click on `Run Exploit!` and hold the X button until you see the EnvironmentLoader. Once you are inside the EnvironmentLoader, select `aroma` to launch the Aroma environment.
     * If your Wii U gets stuck on a white or otherwise frozen screen, wait a few seconds. If nothing happens, reboot the console, [reset the browser's save data](https://en-americas-support.nintendo.com/app/answers/detail/a_id/1507/~/how-to-delete-the-internet-browser-history) and try again.
     * If you see a `Please choose your payload` screen, you should try again and ensure that you are holding `X` long enough. Do not hold the `B` button.
 
     ![](/images/vwii/exploit/environment-loader.png)
 
-1. If you get a warning message about the update folder existing, press the `X` button to block updates and proceed.
+3. If you get a warning message about the update folder existing, press the `X` button to block updates and proceed.
 
     ![](/images/vwii/exploit/update-warning.png)
 
-1. In the Boot Selector, press `A` to launch the Wii U Menu.
+4. In the Boot Selector, press `A` to launch the Wii U Menu.
 
     ![](/images/vwii/exploit/boot-selector.png)
 
@@ -126,8 +126,8 @@ Please note that the `apps` folder inside of the `wiiu` folder (for Wii U homebr
 
 ::: tip
 
-**Although BootMii cannot be installed on vWii, Priiloader adds a crucial level of brick protection, and is highly recommended to install.**
+**Making a vWii-specific NAND backup at this point is highly recommended, as they can be used to recover from bricks.**
 
-[Continue to Priiloader Installation →](priiloader){.btn .btn-solid}
+[Continue to NAND Backup Creation →](nand-backup){.btn .btn-solid}
 
 :::

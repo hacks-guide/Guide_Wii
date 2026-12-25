@@ -109,6 +109,8 @@ If this was caused by a Wii Menu WAD you installed, use [NUSGet](https://github.
 
 If you are actually in the process of a region change, use [ARC-ME](https://github.com/modmii/Any-Region-Changer-ModMii-Edition/releases) to automatically fix all your region settings to match your Wii Menu.
 
+If the Homebrew Channel or Priiloader cannot be accessed, use [Contentbomb](contentbomb) to relaunch the HackMii installer, or to launch custom homebrew.
+
 :::
 
 ### Banner brick
