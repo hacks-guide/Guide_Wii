@@ -6,7 +6,7 @@ outline: false
 
 This guide covers dumping GameCube or Wii game discs to a local SD card or USB drive on your Wii.
 
-## Dumping Compatability
+## Dumping Compatibility
 
 ::: warning
 
