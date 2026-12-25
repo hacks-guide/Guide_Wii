@@ -12,7 +12,7 @@ hero:
 
 ℹ️ **New Exploit Notification**
 
-A new exploit was discovered recently for the original Wii console called [Contentbomb](contentbomb), and is now the primary recommended exploit for SD card users over [Wilbrand](wilbrand). It is faster, requires no unique console information, and can be used on any console from version 2.0-4.3 on any region.
+A new exploit was discovered recently for the Wii console (including vWii) called [Contentbomb](contentbomb), and is now the primary recommended exploit for SD card users over [Wilbrand](wilbrand). It is faster, requires no unique console information, and can be used on any console from version 2.0-4.3 on any region.
 
 No action is needed from users who have already modded their consoles, as all exploits target the same goal (launching the HackMii installer). This notice is temporary while users transition from using Wilbrand to Contentbomb, and will be removed in June 2027.
 
