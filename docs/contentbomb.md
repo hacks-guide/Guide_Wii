@@ -14,7 +14,7 @@ SD cards larger than 2GB will not work on Wii Menu versions before 4.0.
 
 ::: details Technical Information
 
-Contentbomb was discovered around September 2026 as part of the development of the GameCube and Wii emulator [Gecko](https://github.com/ioncodes/gecko). The author of both the exploit (and the creator of the aforementioned emulator) is developer Layle (also known as ioncodes). Contentbomb targets the Yaz0 decompression algorithm used on the SD Card Channel Management menu via specially crafted channel icons. Those channel icons trigger a buffer overflow that corrupts surrounding metadata, leading to arbitrary code execution. The code execution payload is triggered by exiting the menu and selecting `Yes` to the displayed menu prompt, which directly launches boot.elf on the SD card (or boot.dol as fallback).
+Contentbomb was discovered around September 2026 as part of the development of the GameCube and Wii emulator [Gecko](https://github.com/ioncodes/gecko). The author of both the exploit and the aforementioned emulator is Layle (also known as ioncodes). Contentbomb targets the Yaz0 decompression algorithm used on the SD Card Channel Management menu via specially crafted channel icons. Those channel icons trigger a buffer overflow that corrupts surrounding metadata, leading to arbitrary code execution. The code execution payload is triggered by exiting the menu and selecting `Yes` to the displayed menu prompt, which directly launches boot.elf on the SD card (or boot.dol as fallback).
 
 For a much more detailed technical breakdown, see Layle's [first](https://layle.me/posts/contentbomb/) and [second](https://layle.me/posts/contentbomb-update/) blog posts. You can also view the [source code](https://github.com/ioncodes/wii-exploits).
 
