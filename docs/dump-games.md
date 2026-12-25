@@ -30,7 +30,7 @@ A game that functions fine when playing may not be able to be dumped, particular
 
 ### Requirements
 
-* An SD card or USB drive with at least 4.7 GB of free space (8.5 GB if dumping a dual layer disc).
+* An SD card or USB drive with ample free space (1.3 GB for GameCube discs, 4.7 GB for single-layer Wii discs, 8.5 GB for dual-layer Wii discs)
 * [CleanRip](https://oscwii.org/library/app/cleanrip)
 
 ### Section I - Preparation
