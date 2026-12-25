@@ -57,7 +57,7 @@ For a much more detailed technical breakdown, see Layle's [first](https://layle.
 
     ![](/images/exploits/contentbomb/cb-step4.png)
 
-1. You should see three `CONTENTBOMB` channels appear. If you are using an SD card that already has several channels, you must scroll to the right until you can see *at least two* of these channels. Once you can see the channels, select the `Back` button at the bottom right of the screen.
+1. You should see three `CONTENTBOMB` channels appear. If you are using an SD card that already has several channels, you must scroll to the right until you can see *at least two* of these channels. Once you can see the channels, select the `Back` button at the bottom left of the screen.
 
     ![](/images/exploits/contentbomb/cb-step5.png)
 
