@@ -185,6 +185,8 @@ We explicitly recommend the Apple USB Ethernet Adapter (model A1277) for three r
 
 These adapters cannot be bought new from storefronts like Walmart or Amazon, but they can be bought on secondhand marketplaces like eBay by simply searching up the model number. We have a [reflashing guide](a1277-flasher) available for the A1277 with up-to-date instructions for Windows/macOS/Linux.
 
+Please note that the Wii mini MUST have Ethernet support re-enabled as it is not available from factory defaults. Please see the [Ethernet enable](mini-finalizing-setup#wii-mini-ethernet-enable) guide to restore support.
+
 ### Additional Information
 
 For the Wii U, vWii uses the internet settings set in the Wii U's main settings, but can be optionally separated with the `Wii VC Launch` Aroma plugin.
