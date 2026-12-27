@@ -4,7 +4,7 @@ Now that the Homebrew Channel, Priiloader, and cIOS are installed, we are going 
 
 ## Wii mini Ethernet Enable
 
-Wii mini Ethernet Enable is a homebrew app that patches your Wii mini to support wired Ethernet adapters, allowing your console to connect to the internet where previously impossible. Only adapters with the `ASIX AX88772` chipset are supported on the Wii mini. Additionally, homebrew apps that need internet will require the use of a USB hub, as the console only has a singular USB port.
+Wii mini Ethernet Enable is a homebrew app that patches your Wii mini to support wired Ethernet adapters, allowing your console to connect to the internet where previously impossible. Only adapters with the `ASIX AX88772` or `ASIX AX88772A` chipsets are supported on the Wii mini. We explicitly recommend the Apple USB Ethernet Adapter (A1277) for usage with the entire Wii family; more information can be found on the [networking FAQ](faq#wired-networking). Additionally, homebrew apps that need internet will require the use of a USB hub, as the console only has a singular USB port.
 
 ### Requirements
 
