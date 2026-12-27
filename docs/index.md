@@ -160,11 +160,13 @@ Please consult [the storage FAQ](faq#storage-device-faq) for more information.
 
 The Wii is an aging console, and as such, may have difficulties connecting to modern wireless networks.
 
-Its network hardware is based on 802.11g (retroactively named Wi-Fi 3), which operates on the 2.4 GHz band. It also supports a maximum of WPA2-PSK (AES) personal network encryption. You must make sure your network supports these standards if you would like to use Wi-Fi with your Wii; please note that routers from Xfinity and Spectrum are known to be incompatible with these settings.
+Its network hardware is based on 802.11g (retroactively named Wi-Fi 3), which operates on the 2.4 GHz band. It also supports a maximum of WPA2-PSK (AES) personal network encryption. You must make sure your network supports these standards if you would like to use Wi-Fi with your Wii; please note that routers from Xfinity, Spectrum, and Cox are known to be incompatible with these settings.
+
+For LAN/Ethernet networking, we explicitly recommend using the Apple USB Ethernet Adapter (model A1277) as it is widely available on secondhand marketplaces like eBay, cheap, and able to be flashed for support on the Wii. We offer a comprehensive [reflashing guide](a1277-flasher) that only requires the adapter, a Chromium browser, and a PC.
 
 For the Wii U, vWii uses the internet settings set in the Wii U's main settings, but can be optionally separated with the [Wii VC Launch](https://hb-app.store/wiiu/WiiVCLaunch) Aroma plugin.
 
-Please consult [the network FAQ](faq#networking-faq) for more information.
+Please consult [the network FAQ](faq#networking-faq) for more information on the above.
 
 :::
 
