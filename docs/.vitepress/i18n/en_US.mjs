@@ -31,6 +31,16 @@ const themeConfig = {
 		}
 	],
 	sidebar: {
+		[`/a1277-flasher`]: [
+			{
+				text: localeData.guide,
+				items: [
+					{ text: localeData.pages["get-started"], link: `/get-started` },
+					{ text: localeData.pages["a1277-flasher"], link: `/a1277-flasher` },
+				]
+			},
+			sidebar_common
+		],
 		[`/backups`]: [
 			{
 				text: localeData.guide,

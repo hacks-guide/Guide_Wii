@@ -14,8 +14,9 @@
 
 ::: info
 
-**Wii Online Services**
+**Wii Networking**
 
+* [A1277 Ethernet Flashing Guide](a1277-flasher)
 * [Nintendo Wi-Fi Connection](nintendowfc)
 * [Setting RTC Time](wiiconnect24#updating-rtc-clock)
 * [WiiConnect24](wiiconnect24)
