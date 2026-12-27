@@ -150,6 +150,12 @@ For the purpose of using a drive with a Wii, external SSDs are often more expens
 
 ### Wireless Networking
 
+::: warning
+
+We do not recommend using cellular hotspots except as a temporary solution, as they will not work reliably for online play (due to being placed behind CGNAT) and are generally inconsistent. Instead, look into one of the recommended solutions provided below.
+
+:::
+
 The Wii's wireless networking hardware supports the maximum standard of 802.11g on the 2.4 GHz band (retroactively named Wi-Fi 3), with a maximum security level of WPA2-PSK (AES). Therefore, the Wii will NOT be able to connect to the following access points (APs):
 
 * APs enforcing WPA enterprise encryption, or WPA3 only
