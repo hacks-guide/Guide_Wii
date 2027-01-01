@@ -4,7 +4,7 @@ A LetterBomb egy exploit a Wii-hoz ami a Wii Message Board-on keresztül kerül 
 
 ::: info
 
-AZ SD kártya helyes formázásához útmutatásként tekintsd meg [ezt az útmutatót](https://wiki.hacks.guide/wiki/Formatting_an_SD_card). Erősen ajánlott, hogy megnézd, a FAT32 formázás problémái miatt.
+AZ SD kártya helyes formázásához útmutatásként tekintsd meg [ezt az útmutatót](https://wiki.hacks.guide/wiki/Formatting_an_SD_card). If you have problems formatting as FAT32, it is highly recommended that you check it.
 
 :::
 

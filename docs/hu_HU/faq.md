@@ -52,13 +52,13 @@ Ha ezt a hibát kapod, az internetednek vagy a DNS szerverednek problémái vann
 
 #### FORE000006
 
-Ha a FORE000006 hibaüzenetet kapod, a Wii órája valószínűleg rosszul van beállítva. Tekintsd meg [az RTC óra frissítés útmutató](wiiconnect24#updating-rtc-clock) a lépésekért a helyes szinkronizáláshoz. Ha továbbra is kapod a hibát, akkor vedd ki a Wii óra elemét (a rendszer alján található egy csavar mögött) egy óra időtartamra, majd tedd vissza. Utána állítsd be a Wii óráját a megfelelő időre.
+Ha a FORE000006 hibaüzenetet kapod, a Wii órája valószínűleg rosszul van beállítva. Tekintsd meg [az RTC óra frissítés útmutató](wiiconnect24#updating-rtc-clock) a lépésekért a helyes szinkronizáláshoz. If you continue to receive this error, remove the Wii's clock battery (located on the bottom of the system behind a screw) for an hour and reinsert it. Utána állítsd be a Wii óráját a megfelelő időre.
 
 ## Tároló eszköz GYIK
 
 ::: danger
 
-A flash drive-ok NEM ajánlotta a Wii-n, ha lehetséges, mert a megjósolhatatlan viselkedésük és potenciaális elromlásuk a konzolon. Egy USB flash drive használata a következőkhöz vezethet:
+Flash drives are NOT recommended to be used on a Wii if possible because of their unpredictability and potential to become corrupt on the console. Egy USB flash drive használata a következőkhöz vezethet:
 
 - Játék mentések nem töltődnek be
 - UI hibák a homebrew appokban
@@ -148,24 +148,46 @@ Ha egy meghajtót a Wii-vel akarsz használni, a külső SSD-k gyakran drágább
 
 ## Hálózati GYIK
 
+### Wireless Networking
+
+::: warning
+
+We do not recommend using cellular hotspots except as a temporary solution, as they will not work reliably for online play (due to being placed behind CGNAT) and are generally inconsistent. Instead, look into one of the recommended solutions provided below.
+
+:::
+
 A Wii vezeték nélküli hálózati hardvere a 802.11g maximális szabványt támogatja a 2,4 GHz-es sávban (visszamenőlegesen Wi-Fi 3-ként nevezett), a maximális biztonsági szint pedig WPA2-PSK (AES). Ezért a Wii NEM képes csatlakozni a következő hozzáférési pontokhoz (AP):
 
 - WPA enterprise titkosítást vagy csak WPA3 titkosítást kényszerítő hozzáférési pontokhoz
 - A WiFi 3-mal nem visszafelé kompatibilis vagy csak az 5 GHz-es sávban sugárzó AP-khez
 - A 802.11b vagy 802.11g sebességet nem támogató hozzáférési pontok (pl.  a csak 802.11n-t támogató AP-k)
 
-Internet szolgáltatók akikről ismert, hogy olyan routert biztosítanak ami inkompatibilis ezekkel a beállításokkal:
+The following ISPs known to provide routers incompatible with these settings:
 
 - Xfinity
 - Spectrum
 - Cox
 
-Ha az internet szolgáltatód nem engedi megváltoztatni ezeket a beállításokat, vagy a jelenlegi hálózati hardvered nem támogatja, akkor van néhány lehetőséged:
+If your ISP will not let you change these settings, or your current networking hardware is not supported, we have two recommended options:
 
-- Megpróbálhatsz mobil hotspotot használni. Ez nem ajánlott első választásként, mivel általában instabil kapcsolatot eredményez.
-- Használhatsz egy LAN-adaptert. Ennek az `ASIX AX88772` lapkakészlettel kell rendelkeznie, vagy azt kell mondania, hogy „kompatibilis a Wii-vel”. Itt van egy [ajánlott LAN-adapter az Plugable-től](https://a.co/d/g8XvMDp).
-  - Jegyezd meg, a chipset varinánsai (pl. `ASIX AX88772E`) **nem fognak működni** a Wii-al.
-- Alternatívaként vásárolhatsz egy másodlagos routert, és továbbra is használhatod a már meglévő hálózatod. Bármilyen olcsó, a fenti szabványoknak megfelelő router (például a Linksys WRT54G) működni fog.
+- Használhatsz egy LAN-adaptert. See [the below section](#wired-networking) for more information.
+- Alternatívaként vásárolhatsz egy másodlagos routert, és továbbra is használhatod a már meglévő hálózatod. We recommend using GL.iNet travel routers like the [Mango V2](https://www.amazon.com/GL-iNET-GL-MT300N-V2-Repeater-300Mbps-Performance/dp/B073TSK26W) and the [Opal](https://www.amazon.com/GL-iNet-GL-SFT1200-Secure-Travel-Router/dp/B09N72FMH5), as they are tested and known to support the Wii's networking hardware.
+
+### Wired Networking
+
+The Wii, Wii U, and Wii mini are all capable of utilizing a 10/100 Ethernet adapter through an available USB 2.0 port on the console. Specifically, these LAN adapters must have the `ASIX AX88772` or `ASIX AX88772A` chipset; later variants of the chipset such as the `ASIX AX88772C/D/E` will not work.
+
+We explicitly recommend the Apple USB Ethernet Adapter (model A1277) for three reasons:
+
+- It is widely available, as it was produced in the millions over its several year long production run.
+- It is cheap, ranging anywhere in cost from $5-12 typically.
+- While not immediately compatible with the Wii, it can be easily reflashed to support it.
+
+These adapters cannot be bought new from storefronts like Walmart or Amazon, but they can be bought on secondhand marketplaces like eBay by simply searching up the model number. We have a [reflashing guide](a1277-flasher) available for the A1277 with up-to-date instructions for Windows/macOS/Linux.
+
+Please note that the Wii mini MUST have Ethernet support re-enabled as it is not available from factory defaults. Please see the [Ethernet enable](mini-finalizing-setup#wii-mini-ethernet-enable) guide to restore support.
+
+### Additional Information
 
 A Wii U esetében a vWii a Wii U fő beállításaiban megadott internetbeállításokat használja, de opcionálisan szétválasztható a `Wii VC Launch` Aroma plugin segítségével.
 

@@ -16,8 +16,9 @@
 
 ::: info
 
-**Wii Online Services**
+**Wii Networking**
 
+- [A1277 Ethernet Flashing Guide](a1277-flasher)
 - [Nintendo Wi-Fi Connection](nintendowfc)
 - [Setting RTC Time](wiiconnect24#updating-rtc-clock)
 - RiiConnect24, WiiLink, and Wiimmfi
@@ -30,6 +31,7 @@
 **Modding 101**
 
 - [BlueBomb](bluebomb)
+- [Contentbomb](contentbomb)
 - [FlashHax](flashhax)
 - [Legacy Exploits](legacy-exploits)
 - [LetterBomb](letterbomb)
@@ -47,7 +49,7 @@
 - [Types of Bricks](bricks)
 - [Brick Prevention](bricks#brick-prevention)
 - [cIOS](cios)
-- [Creating a NAND Backup (Wii)](nand-backup)
+- [Creating a NAND Backup (Wii and vWii)](nand-backup)
 - [Chaîne Homebrew](hbc)
 - [ModMii](modmii)
 - [Chaine Open Shop](osc)
@@ -66,10 +68,9 @@
 **Homebrew**
 
 - [Création de raccourcis de jeux Wii](wiigsc)
-- [How to dump Channels (WADs)](dump-wads)
-- [How to dump GameCube/Wii Games](dump-games)
-- [Managing GameCube Backups](gc-backups)
-- [Managing Wii Backups](wii-backups)
+- [Dumping Channels (WADs)](dump-wads)
+- [Dumping Wii and GameCube Games](dump-games)
+- [Managing Wii and GameCube Backups](backups)
 - [Priiloader Usage](priiloader-usage)
 - [Homebrew recommandés](recommended-homebrew)
 - [Transferring Save Games](transfer-saves)

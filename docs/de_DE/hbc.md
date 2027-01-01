@@ -88,22 +88,22 @@ Here's a tip - when installing homebrew applications on your SD Card or USB driv
 
 ```shell
 💾 SD Card or USB Drive
-| ╸📁 apps
-    | ╸📁 AppName1
-        | ╸📄 boot.dol
-        | ╸📄 meta.xml
-        | ╸📄 icon.png
-    | ╸📁 AppName2
-        | ╸📄 boot.dol
-        | ╸📄 meta.xml
-        | ╸📄 icon.png
+ ┗ 📁 apps
+   ┣ 📁 AppName1
+   ┃ ┣ 📄 boot.dol
+   ┃ ┣ 📄 meta.xml
+   ┃ ┗ 📄 icon.png
+   ┗ 📁 AppName2
+     ┣ 📄 boot.dol
+     ┣ 📄 meta.xml
+     ┗ 📄 icon.png
 ```
 
 `AppName1` and `AppName2` are placeholder names. Do not nest multiple `apps` folders inside the `apps` folder itself.
 
 ### Autobooten
 
-Wenn du BootMii als boot2 installieren konntest, aber beim Einschalten der Wii nicht jedes Mal den BootMii-Bildschirm laden möchtest, hast du die Möglichkeit, den Autoboot-Vorgang zum Systemmenü einzustellen. This will restore your console behavior to booting to the system menu instaed of to BootMii.
+Wenn du BootMii als boot2 installieren konntest, aber beim Einschalten der Wii nicht jedes Mal den BootMii-Bildschirm laden möchtest, hast du die Möglichkeit, den Autoboot-Vorgang zum Systemmenü einzustellen. This will restore your console behavior to booting to the system menu instead of to BootMii.
 
 1. Open `SD:/bootmii/bootmii.ini` with a text editor.
 2. Ändere `#AUTOBOOT=SYSMENU` zu `AUTOBOOT=SYSMENU` indem du `#` entfernst.
@@ -128,15 +128,17 @@ Du kannst auch die [BootMii Config Editor](https://oscwii.org/library/app/BootMi
 
 ::::
 
-:::: tab Wii mini
+:::: tab vWii/Wii mini
 
-## Homebrew Channel Installation for Wii mini
+## Homebrew Channel Installation for vWii and Wii mini
 
 This guide instructs you on how to install the Homebrew Channel, which is where you will go to launch homebrew applications.
 
 ::: warning
 
 While it is possible to install BootMii on a Wii mini, you will need to solder an SD card slot. That requires opening up your Wii mini and using special tools, so it is not recommended.
+
+BootMii should not be installed on a Wii U.
 
 :::
 
@@ -158,7 +160,7 @@ While it is possible to install BootMii on a Wii mini, you will need to solder a
 
    ![](/images/hackmii/hbc_install.png)
 
-5. Once it is completed, select `Continue`
+5. Once it is completed, select `Continue`.
 
    ![](/images/hackmii/hbc_install_ok.png)
 
@@ -176,15 +178,15 @@ Note: When installing homebrew applications on your USB drive, your folder struc
 
 ```shell
 💾 USB Drive
-| ╸📁 apps
-    | ╸📁 AppName1
-        | ╸📄 boot.dol
-        | ╸📄 meta.xml
-        | ╸📄 icon.png
-    | ╸📁 AppName2
-        | ╸📄 boot.dol
-        | ╸📄 meta.xml
-        | ╸📄 icon.png
+ ┗ 📁 apps
+   ┣ 📁 AppName1
+   ┃ ┣ 📄 boot.dol
+   ┃ ┣ 📄 meta.xml
+   ┃ ┗ 📄 icon.png
+   ┗ 📁 AppName2
+     ┣ 📄 boot.dol
+     ┣ 📄 meta.xml
+     ┗ 📄 icon.png
 ```
 
 `AppName1` and `AppName2` are placeholder names. Do not nest multiple `apps` folders inside the `apps` folder itself.

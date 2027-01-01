@@ -8,6 +8,16 @@ hero:
     src: /images/main-pages/home-page-feature.jpg
 ---
 
+::: info
+
+ℹ️ **Nuovo exploit in arrivo**
+
+Di recente è stato scoperto un nuovo exploit per Wii chiamato [Contentbomb](contentbomb). È ora consigliato al posto di [Wilbrand](wilbrand) per chi ha una scheda SD. È più rapido, non richiede informazioni univoche, consente di modificare più console con la stessa scheda SD e può essere usato con qualsiasi regione su versione dalla 2.0 alla 4.3. In più può essere usato sugli ambienti vWii di qualsiasi versione per chi non vuole modificare la propria console Wii U in anticipo.
+
+Nessuna azione è richiesta per chi ha già modificato la propria console, in quanto tutti gli exploit hanno lo stesso obiettivo (eseguire l'HackMii Installer). Questo avviso è temporaneo durante il trasferimento da Wilbrand a Contentbomb, e sarà rimosso a giugno 2027.
+
+:::
+
 ::: tip
 
 <span style="font-size: 16px;">:clock1: **Tempo di lettura stimato: dai 30 ai 60 minuti**</span>
@@ -152,9 +162,11 @@ La console Wii è ormai datata e, in quanto tale, potrebbe avere difficoltà a c
 
 Il suo hardware di rete si basa su 802.11g (retroattivamente chiamato Wi-Fi 3), che opera sulla banda 2,4 GHz. Supporta inoltre la crittografia di rete personale WPA2-PSK (AES). Se vuoi usare il Wi-Fi su Wii, assicurati che la tua rete supporti questi standard; tieni presente che alcuni router potrebbero essere incompatibili con queste opzioni.
 
+Per reti LAN/Ethernet, consigliamo esplicitamente l'uso dell'adattatore Ethernet USB di Apple (modello A1277) in quanto è ampiamente disponibile sui mercati di seconda mano come eBay, costa poco e può essere riflashato per il supporto Wii. Offriamo una [guida comprensiva](a1277-flasher) che richiede solo l'adattatore, un browser Chromium e un PC.
+
 Per Wii U, vWii utilizza le impostazioni Internet impostate nelle impostazioni di Wii U, ma può essere opzionalmente separato tramite il plugin di Aroma [Wii VC Launch](https://hb-app.store/wiiu/WiiVCLaunch).
 
-Consulta le [domande frequenti sul collegamento di rete](faq#networking-faq) per maggiori informazioni.
+Consulta le [domande frequenti sulla connettività di rete](faq#networking-faq) per maggiori informazioni al riguardo.
 
 :::
 

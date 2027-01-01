@@ -1,6 +1,6 @@
 # A Wii Menu frissítése v4.3-ra
 
-Ez a útmutató elmagyarázza, hogyan frissítheted a Wii menüt a 4.3-as verzióra, ha már homebrew-olt a Wii-od.
+This tutorial will explain how to update your Wii Menu to version 4.3 if you have already exploited your Wii.
 
 ::: warning
 

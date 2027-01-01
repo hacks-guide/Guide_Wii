@@ -1,10 +1,10 @@
 # Creare un backup della NAND (Wii U)
 
-Per proteggere la console Wii U da brick permanenti, questa guida ti istruirà su come creare un backup della NAND.
+Questa guida ti mostrerà come creare un backup della NAND per Wii U (l'intera console, non solo vWii).
 
 ::: tip
 
-Se hai già modificato la console e creato un backup della NAND, procedi con l'[installazione dell'Homebrew Channel](vwii-homebrew-channel).
+Se stai cercando di modificare vWii e hai già un backup della NAND di Wii U, procedi a [Installare l'Homebrew Channel su vWii](vwii-homebrew-channel).
 
 :::
 
@@ -108,16 +108,6 @@ Per far funzionare l'exploit, assicurati che la console sia connessa a Internet.
 
    ![](/images/vwii/nand-backup/backup-result.png)
 
-5. Ora puoi eliminare quei file dalla scheda SD per liberare spazio.
-
-6. Estrai la scheda SD dal PC e inseriscila nella console.
-
 ---
 
-::: tip
-
-**Ora che hai un backup della NAND salvato, puoi iniziare a installare l'Homebrew Channel sul menu di vWii.**
-
-[Continua con l'installazione di HBC →](vwii-homebrew-channel){.btn .btn-solid}
-
-:::
+[← Ritorna all'indice](site-navigation){.btn .btn-solid}

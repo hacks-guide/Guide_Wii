@@ -14,7 +14,7 @@ A brickelődés legkönyebben úgy előzhető meg, ha megismered a leggyakoribb 
 | Kényelmes modding szoftver, mint például a `Pimp My Wii` használata |                                                                           Az olyan modder szoftverek, mint a `Pimp My Wii`, a konzol módosításának megkönnyítését célozzák, de végső soron veszélyes fekete dobozok. Gyakran szükségtelen, hibás módosításokat hajtanak végre a konzolon egy egyszerű cél elérése érdekében, és használhatatlanná tehetik azt. Úgy véljük, hogy a ModMii **kivétel** ez alól, mivel nyílt forráskódú, tesztelt és végső soron az útmutató készítői által ellenőrzött.                                                                           |
 |           A `DARKCORP`-hoz hasonló IOS csomagok telepítése          |                                                                         Az IOS-csomagok már évek óta elavult koncepciók, mivel a konzolodon található fontos IOS-okat cIOS-okkal írják felül. Ezeket egyáltalán nem támogatjuk, és nem kompatibilisek ezzel az útmutatóval, mivel számos megmagyarázhatatlan problémát okozhatnak, például azt, hogy a Homebrew Channel fejjel lefelé jelenik meg. Ha IOS-csomaggal ellátott konzolt kell javítanod, lásd a [ModMii](modmii#hackmii-solutions-wizard)-t.                                                                        |
 |     Más konzolról származó NAND biztonsági mentés visszatöltése     |                             Ez azonnal és valószínűleg **visszafordíthatatlanul tönkreteszi** a Wii-det. A NAND-od egyedi AES/HMAC-kulcsokkal rendelkezik, amelyek a konzolodba vannak beépítve. Ha egy másik konzol NAND-mentését telepíted, a Wii hardvere nem fogja tudni ellenőrizni a NAND-od hitelességét. Ennek következtében leáll, és nem fog elindulni. If you have a NAND backup for your console that is nonfunctional, use the [factory reset](factory-reset) guide to create a functional, blank NAND.                            |
-|                Más rendszerhez készül IOS telepítése                |                                                                                                     Ez a legrosszabb esetben egy „brick”-et eredményez, és ezt jobb elkerülni. A legjobb példa erre egy Wii IOS telepítése egy Wii minire; a Wii minit Wi-Fi kártya nélkül tervezték. Ha Wii IOS-t telepítesz a konzolra, az ellenőrzi a Wi-Fi kártya meglétét, de nem talál ilyet. Ennek eredményeként lefagy, és létrehozza a fent említett Wi-Fi bricket.                                                                                                    |
+|                Más rendszerhez készül IOS telepítése                |                                                                                               Ez a legrosszabb esetben egy „brick”-et eredményez, és ezt jobb elkerülni. A legjobb példa erre egy Wii IOS telepítése egy Wii minire; a Wii minit Wi-Fi kártya nélkül tervezték. Ha Wii IOS-t telepítesz a konzolra, az ellenőrzi a Wi-Fi kártya meglétét, de nem talál ilyet. As a result, it will hang and create the aforementioned [Wi-Fi brick](#wi-fi-brick).                                                                                              |
 |                     Téves konzol régió módosítás                    |                                                                                                      A régiózárak könnyen megkerülhetők olyan szoftverekkel, mint a [Priiloader](priiloader), így gyakran nincs ok a konzol régióváltására. Ha mégis ezt választod, **rendkívül óvatosnak** kell lenned, mivel a folyamat használhatatlanná teheti a Wii-det, ha nem tudod, mit csinálsz; különösen akkor, ha régióváltókat használsz a Wii-hez egy vWii-n vagy Wii mini-n, vagy fordítva.                                                                                                      |
 |                 Más régió frissítéseinek telepítése                 | A konzol régiójának megváltoztatásával összefüggésben gyakran nincs értelme ezt megtenni. A legrosszabb esetben ez a [koreai Kii/Error 003](bricks#koreankiierror-003-brick) hibához vezethet, ami valószínűleg használhatatlanná teszi a konzolodat. Erősen javasoljuk, hogy futtasd le a [SysCheck](syscheck) programot a konzolodon, ha bármilyen verzióváltoztatást tervezel, hogy így meg tudd állapítani az eredeti régióját. Ha frissítéseket próbálsz telepíteni egy koreai konzolra, kérj segítséget az oldal alján található utasítások segítségével. |
 |     Nem RCE-vel javított Nintendo WFC-szolgáltatások használata     |                                                                                                               Kizárólag a [Nintendo WFC](nintendowfc)-útmutatóban szereplő WFC-szolgáltatások használatát javasoljuk, mivel ezekről ismert, hogy javításokkal védik őket a Wii RCE-sebezhetőségei (távoli kódfutás) ellen. Más szolgáltatások esetében nincs ilyen védelem, ami miatt a szervereiken működő rosszindulatú felhasználók tönkretehetik a Wii-od.                                                                                                               |
@@ -75,8 +75,8 @@ Az alábbi tábla a következő szinkódolást használja a lehetséges megoldá
 | 🟩 VAGY 🟦<br>[Banner brick (nem elérhető a Wii menu)](#banner-brick) |                                                                              Egy fekete képernyőt látsz a Health and Safety képernyőn `A` gombot nyomva. Ez egy WAD telepítése után történt.                                                                              |
 |                          🟩 VAGY 🟦<br>[Mail brick](#mail-brick)                         |               Egy fekete képernyőt látsz a Health and Safety képernyőn `A` gombot nyomva. Ez véletlenül történik, DE hozzá tudsz férni a Maintenance Mode-hoz a `+` és a `-` nyomva tartásával a Health and Safety képernyőn, ami utána automatikusan indul.              |
 |                             🟦<br>[Téma brick](#theme-brick)                             |                                                                              Egy fekete képernyőt látsz a Health and Safety képernyőn `A` gombot nyomva. Ez egy téma telepítése után történt.                                                                             |
-|                    🟦<br>[Wii Menu/Opera brick](#wii-menuopera-brick)                    |                                                                                                   A Wii elindul, de rögtön egy olyan hibát látsz, ami az Opera web böngészőre hasonlít.                                                                                                   |
-|                       🟨<br>[Error 003](#koreankiierror-003-brick)                       |                                                                                                        Wii elindul és a következő üzenetet látod `Error:003 unauthorized device has been detected.`                                                                                                       |
+|                  🟦<br>[Wii Menu/Opera brick](#wii-menu-and-opera-brick)                 |                                                                                                   A Wii elindul, de rögtön egy olyan hibát látsz, ami az Opera web böngészőre hasonlít.                                                                                                   |
+|                     🟨<br>[Error 003](#koreankii-and-error-003-brick)                    |                                                                                                        Wii elindul és a következő üzenetet látod `Error:003 unauthorized device has been detected.`                                                                                                       |
 |                               🟨<br>[IOS brick](#ios-brick)                              |                                                                                   A Wii elindul és semmi nem történik; a konzol marad fekete képernyőnél. A BootMii elérhető boot2-ként.                                                                                  |
 |                             🟥<br>[Wi-Fi brick](#wi-fi-brick)                            | A Wii elindul és semmi nem történik; a konzol marad fekete képernyőnél. A Wii bekapcsolható egy Wiimote-tal és a Recovery Mode elérhető. A BootMii boot2-ként nem elérhető. **Gyakori a Wii mini-n miután rossz IOS került telepítésre**. |
 |                      🟥<br>[Alacson szintű brick](#low-level-brick)                      |                           A Wii elindul és semmi nem történik; a konzol marad fekete képernyőnél. A konzol nem kapcsolható be egy Wiimote-tal. A Recovery mode nem elérhető. A BootMii boot2-ként nem elérhető.                           |
@@ -97,10 +97,6 @@ Amikor a Wii-beállításokhoz navigálsz, az Opera webböngésző hibaüzenetet
 
 A semibrick akkor következik be, ha a konzol régiójától éltérő Wii menüt vagy témát telepítesz. Mivel a Wii Settings menüje HTML oldalak segítségével jelenik meg az Operával, a témák gyakran kicserélik ezeket az oldalakat, és más könyvtárakba helyezik őket; ez lényegében egy `404 Not Found` hibához vezet, de egy konzol brick formájában.
 
-<!--What does this pull request do? Why is it needed?-->
-
-konzol brick.
-
 ![](/images/bricks/semibrick.png)
 
 #### Megoldások
@@ -112,6 +108,8 @@ Ha ez egy telepített téma miatt történt, használd a [csm-installer](themes)
 Ha a hibát egy telepített Wii Menu WAD okozta, töltsd le és telepítsd az eredeti Wii menüt a [NUSGet](https://github.com/NinjaCheetah/NUSGet) segítségével. **A Wii Menu WAD letöltésekor légy óvatos**. Ellenőrizd, hogy a konzolodnak megfelelő verziót a megfelelő régióval töltötted le.
 
 Ha éppen egy régió csere folyamatában vagy, használd az [ARC-ME](https://github.com/modmii/Any-Region-Changer-ModMii-Edition/releases)-t, hogy automatikusan javítsa a régió beállításaidat, hogy passzoljon a Wii Menu-dhöz.
+
+If the Homebrew Channel or Priiloader cannot be accessed, use [Contentbomb](contentbomb) to relaunch the HackMii installer, or to launch custom homebrew.
 
 :::
 
@@ -179,7 +177,7 @@ Ennek a problémának a megoldásához nyisd meg a Homebrew Channel-t a Priiload
 
 :::
 
-### Wii Menu/Opera brick
+### Wii Menu and Opera brick
 
 ::: details
 
@@ -205,7 +203,7 @@ Alternatívaként a [Recovery Mode](recovery-mode) is használható a helyreáll
 
 :::
 
-### KoreanKii/Error 003 Brick
+### KoreanKii and Error 003 Brick
 
 ::: details
 

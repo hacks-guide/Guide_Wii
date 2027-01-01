@@ -23,6 +23,7 @@ Le istruzioni elencate in questa guida **CANCELLERANNO LA MEMORIA DI SISTEMA DEL
 ::: danger
 
 Se stai formattando la console perché:
+
 - Vuoi rimodificarla
 - Vuoi aggiornare homebrew e/o cIOS obsoleti
 - Vuoi cambiare la scheda SD

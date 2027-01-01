@@ -1,6 +1,6 @@
 # Kezdés
 
-Ez a Wii-hoz és a Wii mini-hez listázott exploit a HackMii telepítőhöz fog vinni. A HackMii telepítő telepíteni fogja a Homebrew Channel-t (ami homebrew-ok indítására szolgál) valamint a BootMii-t (NAND mentések készítéséhez, helyreállításához használt), függően a konzolodtól.
+Ez a Wii-hoz és a Wii mini-hez listázott exploit a HackMii telepítőhöz fog vinni. The HackMii installer will install the Homebrew Channel (used for launching homebrew) as well as BootMii (used for creating and restoring NAND backups), depending on your console.
 
 A Wii mód a Wii U-n kicsit más exploitálási folyamattal rendelkezik, és nem fogja elindítani a HackMii telepítőt. E helyett a Wii módot támadod majd a Wii U menün keresztül a leírt folyamattal.
 

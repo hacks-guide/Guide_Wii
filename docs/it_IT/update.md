@@ -1,6 +1,6 @@
 # Aggiornare il menu Wii alla 4.3
 
-Questa guida spiegherà come aggiornare il menu Wii alla versione 4.3, se hai la console già modificata.
+Questa guida spiegherà come aggiornare il menu Wii alla versione 4.3 se hai la console già modificata.
 
 ::: warning
 

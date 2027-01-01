@@ -79,7 +79,7 @@ Se vuoi ripristinare i dati di salvataggio di un gioco, usa Dolphin per importar
 
    ![](/images/bootmii/BootMii_NAND_Konami.png)
 
-10. BootMii eseguirà il processo di ripristino in modalità simulata, indicando quali dati verranno cancellati o riscritti. Una volta terminata la simulazione, hai un'ultima possibilità di annullare l'operazione. Altrimenti, premi START o il pulsante Eject per procedere.
+10. BootMii eseguirà il processo di ripristino in modalità simulata, indicando quali dati verranno cancellati o riscritti. Una volta terminata la simulazione, hai un'ultima possibilità di annullare l'operazione. Altrimenti, premi START o il pulsante EJECT per procedere.
 
     ![](/images/bootmii/BootMii_NAND_Restore.png)
 

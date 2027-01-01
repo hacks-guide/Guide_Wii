@@ -4,7 +4,7 @@ LetterBomb은 Wii 메시지 보드를 사용하여 트리거되는 Wii용 취약
 
 ::: info
 
-SD 카드를 올바르게 포맷하는 방법에 대한 지침은 [이 가이드](https://wiki.hacks.guide/wiki/Formatting_an_SD_card)를 참조합니다. FAT32로 포맷하면 문제가 발생할 수 있으므로 확인하는 것이 좋습니다.
+SD 카드를 올바르게 포맷하는 방법에 대한 지침은 [이 가이드](https://wiki.hacks.guide/wiki/Formatting_an_SD_card)를 참조합니다. If you have problems formatting as FAT32, it is highly recommended that you check it.
 
 :::
 

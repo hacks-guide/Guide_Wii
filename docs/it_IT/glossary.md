@@ -62,9 +62,9 @@ Il glossario è ancora in **fase di preparazione** è non è completamente finit
 
 ## G
 
-| Termine         | Definizione                                                                                                                                                                                                                                                                                           |
-| --------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Gioco di backup | Una copia dei dati di un gioco che risiedono su un supporto come un disco o una cartuccia, che sono stati raccolti e salvati in un luogo separato per motivi di conservazione o di utilità (es: giocare da USB invece che dal supporto originale). |
+| Termine         | Definizione                                                                                                                                                                                                                                                                            |
+| --------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Gioco di backup | Una copia dei dati di un gioco che risiedono su un supporto come un disco o una cartuccia, che sono stati raccolti e salvati in un luogo separato per motivi di conservazione o di utilità (come giocare da USB invece che dal supporto originale). |
 
 ## H
 

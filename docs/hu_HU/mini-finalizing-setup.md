@@ -4,7 +4,7 @@ Most, hogy a Homebrew Channel, Priiloader és cIOS telepítésre került, végle
 
 ## Wii mini Ethernet Enable
 
-A Wii mini Ethernet Enable egy homebrew app ami úgy patcheli a Wii mini-det, hogy támogassa a vezetékes Ethernet adaptereket, lehetővé téve a konzolod számára, hogy olyan helyen is elérje az internetet ahol korábban nem volt lehetséges. Csak az `ASIX AX88772` chipset-tel rendelkező adapterek támogatottak a Wii mini-n. Továbbá, a homebrew appok esetén, amik internetet igényelnek szükség van egy USB hub-ra, mert a konzolnak csak egy USB portja van.
+A Wii mini Ethernet Enable egy homebrew app ami úgy patcheli a Wii mini-det, hogy támogassa a vezetékes Ethernet adaptereket, lehetővé téve a konzolod számára, hogy olyan helyen is elérje az internetet ahol korábban nem volt lehetséges. Only adapters with the `ASIX AX88772` or `ASIX AX88772A` chipsets are supported on the Wii mini. We explicitly recommend the Apple USB Ethernet Adapter (A1277) for usage with the entire Wii family; more information can be found on the [networking FAQ](faq#wired-networking). Továbbá, a homebrew appok esetén, amik internetet igényelnek szükség van egy USB hub-ra, mert a konzolnak csak egy USB portja van.
 
 ### Követelmények
 
@@ -98,6 +98,6 @@ Ahhoy, hogy használni tudj olyan szolgáltatásokat, mint a WiiConnect24 el kel
 
 **Most, hogy a Wii mini telepítésed teljes, telepítheted az Open Shop Channel-t, ami a homebrew programok megbízható tárháza és hozzáférhető mind egy Wii mini-ről vagy egy számítógépről.**
 
-[Folytatás az Open Shop Channel telepítésével →](priiloader){.btn .btn-solid}
+[Folytatás az Open Shop Channel telepítésével →](osc){.btn .btn-solid}
 
 :::

@@ -45,11 +45,11 @@ Below is a single WBFS example, and a split WBFS example. A WBFS needs to be spl
 ```shell
 💾 SD Card or USB Drive
  ┗ 📂wbfs
-    ┣ 📂GameName [GameID]
-    ┃  ┗ 📜gameid.wbfs (for non-split titles)
-    ┗ 📂GameName [GameID]
-       ┣ 📜gameid.wbfs
-       ┗ 📜gameid.wbf1
+   ┣ 📂GameName [GameID]
+   ┃ ┗ 📜gameid.wbfs (for non-split titles)
+   ┗ 📂GameName [GameID]
+     ┣ 📜gameid.wbfs
+     ┗ 📜gameid.wbf1
 ```
 
 ## WiiFlow Lite

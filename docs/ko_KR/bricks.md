@@ -14,7 +14,7 @@ Bricks can best be prevented by educating yourself on the common risks that lead
 |     Use convenience modding software like `Pimp My Wii`     |                                                                     Modding software like `Pimp My Wii` is intended to make console modification easy, but they are ultimately a **dangerous black box**. They often make breaking, unnecessary changes to your console to accomplish a simple objective, and can render your console unusable. We hold that ModMii is an **exception** to this as it is open source, tested, and ultimately vetted by guide staff.                                                                     |
 |              Install IOS packs like `DARKCORP`              |                                                                                IOS packs are a concept that have been outdated for years, as they overwrite crucial IOS on your console with cIOS. They are wholly unsupported and incompatible with this guide as can cause several unexplainable issues, such as the Homebrew Channel being upside down. If you need to fix a console with an IOS pack, see [ModMii](modmii#hackmii-solutions-wizard).                                                                                |
 |         Restoring NAND backups from another console         |                  This will immediately and likely **irreversibly** brick your Wii. Your NAND has unique AES/HMAC keys that are hardcoded to your console. By installing another console's NAND backup, the Wii's hardware will be unable to verify the authenticity of your NAND. As a result, it will halt and refuse to start up. If you have a NAND backup for your console that is nonfunctional, use the [factory reset](factory-reset) guide to create a functional, blank NAND.                  |
-|          Installing IOS designed for another system         |                                                                      This will result in a brick in the worst case scenario and is best avoided. The best example is installing a Wii IOS on a Wii mini; the Wii mini was designed without a Wi-Fi card. If you install a Wii IOS on the console, it will check for the presence of a Wi-Fi card and find none. As a result, it will hang and create the aformentioned [Wi-Fi brick](#wi-fi-brick).                                                                     |
+|          Installing IOS designed for another system         |                                                                     This will result in a brick in the worst case scenario and is best avoided. The best example is installing a Wii IOS on a Wii mini; the Wii mini was designed without a Wi-Fi card. If you install a Wii IOS on the console, it will check for the presence of a Wi-Fi card and find none. As a result, it will hang and create the aforementioned [Wi-Fi brick](#wi-fi-brick).                                                                     |
 |             Changing console region erroneously             |                                                                                   Region locks can be easily bypassed via software like [Priiloader](priiloader), as such, there is often no reason to region change your console. If you choose to, you must exercise **extreme caution** as the process can render your Wii unusable if you do not know what you are doing; especially if you use region changers for the Wii on a vWii or Wii mini, or vice versa.                                                                                   |
 |            Installing updates for another region            | Going in-hand with console region changes, there is often no reason to do this. In the worst case, it can result in a [Korean Kii/Error 003](bricks#koreankiierror-003-brick) brick, which will likely render your console unusable. You are highly advised to run [SysCheck](syscheck) on your console if you plan to make any version changes, such that you can determine its original region. Seek support using instructions at the bottom of the page if you are attempting to apply updates to a Korean console. |
 |         Using non-RCE patched Nintendo WFC services         |                                                                                                                   We only recommend using the WFC services provided in the [Nintendo WFC](nintendowfc) guide as they are known to be patched against RCE (remote code execution) exploits for the Wii. Other services are not patched against RCE, which could allow bad actors on their servers to brick your Wii.                                                                                                                  |
@@ -75,8 +75,8 @@ The below table uses the following color coding for possible solutions:
 | 🟩 OR 🟦<br>[Banner brick (cannot access Wii menu)](#banner-brick) |                                                                     You see a black screen after pressing `A` to start on the Health and Safety screen. This happened after installing a WAD.                                                                    |
 |                         🟩 OR 🟦<br>[Mail brick](#mail-brick)                         |        You see a black screen after pressing `A` to start on the Health and Safety screen. This happened at random, BUT you can access Maintenance Mode by holding `+` and `-` on the Health and Safety screen, after which it should start automatically.       |
 |                           🟦<br>[Theme brick](#theme-brick)                           |                                                                           You see a black screen after pressing `A` to start on the Health and Safety screen. 이 문제는 테마를 설치한 후에 발생했습니다.                                                                           |
-|                   🟦<br>[Wii Menu/Opera brick](#wii-menuopera-brick)                  |                                                                                                 Wii starts, but you instantly see an error that resembles the Opera web browser.                                                                                                 |
-|                      🟨<br>[Error 003](#koreankiierror-003-brick)                     |                                                                                                      Wii starts, and you see the message `Error:003 unauthorized device has been detected.`                                                                                                      |
+|                🟦<br>[Wii Menu/Opera brick](#wii-menu-and-opera-brick)                |                                                                                                 Wii starts, but you instantly see an error that resembles the Opera web browser.                                                                                                 |
+|                   🟨<br>[Error 003](#koreankii-and-error-003-brick)                   |                                                                                                      Wii starts, and you see the message `Error:003 unauthorized device has been detected.`                                                                                                      |
 |                             🟨<br>[IOS brick](#ios-brick)                             |                                                                                Wii starts, and nothing happens; console remains on a black screen. BootMii as boot2 is accessible.                                                                               |
 |                           🟥<br>[Wi-Fi brick](#wi-fi-brick)                           | Wii starts, and nothing happens; console remains on a black screen. Wii can be powered on with a Wiimote and Recovery Mode can be accessed. BootMii as boot2 is inaccessible. **Common on Wii mini after installing wrong IOS**. |
 |                       🟥<br>[Low-level brick](#low-level-brick)                       |                     Wii starts, and nothing happens; console remains on a black screen. The console cannot be powered on with a Wiimote. Recovery mode cannot be accessed. BootMii as boot2 is inaccessible.                     |
@@ -95,11 +95,7 @@ Wii 설정으로 이동하려고 할 때 오페라 웹 브라우저에서 '현�
 
 #### 원인
 
-반벽돌은 다른 지역의 Wii 메뉴나 다른 지역의 커스텀 테마가 설치되면 발생합니다. As the Wii Settings menu is rendered using HTML pages with Opera, themes often replace these pages and put them in different directories; essentially leading to a `404 Not Found` error but in the form of a con**Description**
-
-<!--What does this pull request do? Why is it needed?-->
-
-sole brick.
+반벽돌은 다른 지역의 Wii 메뉴나 다른 지역의 커스텀 테마가 설치되면 발생합니다. Wii 설정 메뉴는 오페라에서 HTML 페이지를 사용하여 렌더링되므로 테마가 이러한 페이지를 대체하여 다른 디렉터리에 넣는 경우가 많습니다. 기본적으로 `404 Not Found` 오류가 발생하지만 콘솔 벽돌 형태입니다.
 
 ![](/images/bricks/semibrick.png)
 
@@ -112,6 +108,8 @@ AnyRegion Changer에서 콘솔 지역이 설치한 테마나 Wii 메뉴와 동�
 If this was caused by a Wii Menu WAD you installed, use [NUSGet](https://github.com/NinjaCheetah/NUSGet) to re-obtain your original Wii Menu. **Be cautious when downloading the Wii Menu WAD**. 지역에 맞는 동일한 버전을 선택했는지 확인하세요.
 
 실제로 지역 변경 중이라면 [ARC-ME](https://github.com/modmii/Any-Region-Changer-ModMii-Edition/releases)를 사용하면 모든 지역 설정이 Wii 메뉴와 일치하도록 자동으로 수정됩니다.
+
+If the Homebrew Channel or Priiloader cannot be accessed, use [Contentbomb](contentbomb) to relaunch the HackMii installer, or to launch custom homebrew.
 
 :::
 
@@ -179,7 +177,7 @@ You attempt to start the Wii, the Health and Safety screen shows up, and when A 
 
 :::
 
-### Wii 메뉴/오페라 벽돌
+### Wii Menu and Opera brick
 
 ::: details
 
@@ -205,7 +203,7 @@ Priiloader가 없거나 Wii에 개조가 적용되지 않은 경우 [BlueBomb](b
 
 :::
 
-### KoreanKii/오류 003 벽돌
+### KoreanKii and Error 003 Brick
 
 ::: details
 

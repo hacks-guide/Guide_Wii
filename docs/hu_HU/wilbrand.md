@@ -4,7 +4,17 @@ A Wilbrand egy exploit a Wii-hoz ami a Wii Message Board-on keresztül kerül ki
 
 ::: info
 
-AZ SD kártya helyes formázásához útmutatásként tekintsd meg [ezt az útmutatót](https://wiki.hacks.guide/wiki/Formatting_an_SD_card). Erősen ajánlott, hogy megnézd, a FAT32 formázás problémái miatt.
+ℹ️ **New Exploit Notification**
+
+A new exploit was discovered recently for the Wii called [Contentbomb](contentbomb), and is now the primary recommended exploit for SD card users over Wilbrand. It is faster, requires no unique console information, allows modding several consoles with the same SD card, and can be used on any console from version 2.0-4.3 on any region. It can additionally be used in vWii environments on any version for users who do not want to mod their Wii U in advance.
+
+This notice is temporary while users transition from using Wilbrand to Contentbomb, and will be removed in June 2027.
+
+:::
+
+::: info
+
+AZ SD kártya helyes formázásához útmutatásként tekintsd meg [ezt az útmutatót](https://wiki.hacks.guide/wiki/Formatting_an_SD_card). If you have problems formatting as FAT32, it is highly recommended that you check it.
 
 A 2GB-nál nagyobb SD kártyák nem fognak működni a Wii Menu 4.0-nál korábbi verzióival.
 

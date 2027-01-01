@@ -1,6 +1,6 @@
 # 更新 Wii 菜单至 v4.3
 
-如果您已经破解了 Wii，本教程将解释如何将 Wii 菜单更新至 4.3 版本。
+This tutorial will explain how to update your Wii Menu to version 4.3 if you have already exploited your Wii.
 
 ::: warning
 

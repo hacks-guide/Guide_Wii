@@ -14,8 +14,9 @@
 
 ::: info
 
-**Servizi online per Wii**
+**Reti su Wii**
 
+- [Guida al flash Ethernet per A1277](a1277-flasher)
 - [Nintendo Wi-Fi Connection](nintendowfc)
 - [Impostare l'RTC](wiiconnect24#updating-rtc-clock)
 - [WiiConnect24](wiiconnect24)
@@ -27,6 +28,7 @@
 **Guide sugli exploit**
 
 - [BlueBomb](bluebomb)
+- [Contentbomb](contentbomb)
 - [FlashHax](flashhax)
 - [Exploit legacy](legacy-exploits)
 - [LetterBomb](letterbomb)
@@ -43,7 +45,7 @@
 - [Panoramica sui brick](bricks)
 - [Prevenzione dai brick](bricks#brick-prevention)
 - [cIOS](cios)
-- [Creare un backup della NAND (Wii)](nand-backup)
+- [Creare un backup della NAND (Wii e vWii)](nand-backup)
 - [Homebrew Channel](hbc)
 - [ModMii](modmii)
 - [Open Shop Channel](osc)
@@ -61,10 +63,9 @@
 **Homebrew**
 
 - [Creare collegamenti di giochi Wii](wiigsc)
-- [Come effettuare il dump dei canali (WAD)](dump-wads)
-- [Come effettuare il dump dei giochi GameCube/Wii](dump-games)
-- [Gestire i backup GameCube](gc-backups)
-- [Gestire i backup Wii](wii-backups)
+- [Dump dei canali (WAD)](dump-wads)
+- [Dump dei giochi Wii e GameCube](dump-games)
+- [Gestire i backup Wii e GameCube](backups)
 - [Come usare Priiloader](priiloader-usage)
 - [Homebrew consigliati](recommended-homebrew)
 - [Trasferire i dati di salvataggio](transfer-saves)

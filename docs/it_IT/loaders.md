@@ -46,7 +46,7 @@ Di seguito, un esempio di un WBFS singolo e di un WBFS diviso. Un WBFS deve esse
 💾 Scheda SD o Unità USB
  ┗ 📂wbfs
     ┣ 📂NomeGioco [IdGioco]
-    ┃  ┗ 📜idgioco.wbfs (per titoli non divisi)
+    ┃ ┗ 📜idgioco.wbfs (per titoli non divisi)
     ┗ 📂NomeGioco [IdGioco]
        ┣ 📜idgioco.wbfs
        ┗ 📜idgioco.wbf1

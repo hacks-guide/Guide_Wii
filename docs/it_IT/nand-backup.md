@@ -2,9 +2,11 @@
 outline: false
 ---
 
-# Creare un backup della NAND (Wii)
+# Creare un backup della NAND (Wii e vWii)
 
 Per proteggere la console Wii da brick permanenti, questa guida istruirà su come creare un backup della NAND. Si consiglia di usare **nanddumper@ios** o **BootMii** come alternativa per chi può usare una scheda SD.
+
+Per chi ha vWii, è sempre consigliato l'uso di **nanddumper@ios**.
 
 :::details Inserire un backup della NAND nell'emulatore Dolphin
 

@@ -88,22 +88,22 @@ Al momento de copiar aplicaciones homebrew a tu tarjeta SD o unidad USB, la estr
 
 ```shell
 💾 SD Card or USB Drive
-| ╸📁 apps
-    | ╸📁 AppName1
-        | ╸📄 boot.dol
-        | ╸📄 meta.xml
-        | ╸📄 icon.png
-    | ╸📁 AppName2
-        | ╸📄 boot.dol
-        | ╸📄 meta.xml
-        | ╸📄 icon.png
+ ┗ 📁 apps
+   ┣ 📁 AppName1
+   ┃ ┣ 📄 boot.dol
+   ┃ ┣ 📄 meta.xml
+   ┃ ┗ 📄 icon.png
+   ┗ 📁 AppName2
+     ┣ 📄 boot.dol
+     ┣ 📄 meta.xml
+     ┗ 📄 icon.png
 ```
 
 `AppName1` and `AppName2` are placeholder names. Do not nest multiple `apps` folders inside the `apps` folder itself.
 
 ### Autobooting
 
-If you were able to install BootMii as boot2, but don't want to load the BootMii screen every time you turn on the Wii, you have the option of setting it to autoboot to the system menu. This will restore your console behavior to booting to the system menu instaed of to BootMii.
+If you were able to install BootMii as boot2, but don't want to load the BootMii screen every time you turn on the Wii, you have the option of setting it to autoboot to the system menu. This will restore your console behavior to booting to the system menu instead of to BootMii.
 
 1. Open `SD:/bootmii/bootmii.ini` with a text editor.
 2. Change `#AUTOBOOT=SYSMENU` to `AUTOBOOT=SYSMENU` by deleting the `#`.
@@ -128,15 +128,17 @@ You can also use the [BootMii Config Editor](https://oscwii.org/library/app/Boot
 
 ::::
 
-:::: tab Wii mini
+:::: tab vWii/Wii mini
 
-## Homebrew Channel Installation for Wii mini
+## Homebrew Channel Installation for vWii and Wii mini
 
 This guide instructs you on how to install the Homebrew Channel, which is where you will go to launch homebrew applications.
 
 ::: warning
 
 También es posible instalar BootMii en la Wii mini, aunque necesitarás soldar una ranura para tarjetas SD. Esto requiere desarmar tu consola y usar equipo especial, por lo que no es recomendable.
+
+BootMii should not be installed on a Wii U.
 
 :::
 
@@ -158,7 +160,7 @@ También es posible instalar BootMii en la Wii mini, aunque necesitarás soldar 
 
    ![](/images/hackmii/hbc_install.png)
 
-5. Once it is completed, select `Continue`
+5. Once it is completed, select `Continue`.
 
    ![](/images/hackmii/hbc_install_ok.png)
 
@@ -176,15 +178,15 @@ Note: When installing homebrew applications on your USB drive, your folder struc
 
 ```shell
 💾 USB Drive
-| ╸📁 apps
-    | ╸📁 AppName1
-        | ╸📄 boot.dol
-        | ╸📄 meta.xml
-        | ╸📄 icon.png
-    | ╸📁 AppName2
-        | ╸📄 boot.dol
-        | ╸📄 meta.xml
-        | ╸📄 icon.png
+ ┗ 📁 apps
+   ┣ 📁 AppName1
+   ┃ ┣ 📄 boot.dol
+   ┃ ┣ 📄 meta.xml
+   ┃ ┗ 📄 icon.png
+   ┗ 📁 AppName2
+     ┣ 📄 boot.dol
+     ┣ 📄 meta.xml
+     ┗ 📄 icon.png
 ```
 
 `AppName1` and `AppName2` are placeholder names. Do not nest multiple `apps` folders inside the `apps` folder itself.

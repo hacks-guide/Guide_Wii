@@ -87,16 +87,16 @@ Ora puoi usare l'Homebrew Channel per avviare app homebrew e BootMii per eseguir
 Nota: quando installi applicazioni homebrew sulla scheda SD o sull'unità USB, la struttura delle cartelle dovrebbe essere così:
 
 ```shell
-💾 Scheda SD o unità USB
-| ╸📁 apps
-    | ╸📁 NomeApp1
-        | ╸📄 boot.dol
-        | ╸📄 meta.xml
-        | ╸📄 icon.png
-    | ╸📁 NomeApp2
-        | ╸📄 boot.dol
-        | ╸📄 meta.xml
-        | ╸📄 icon.png
+💾 Scheda SD o Unità USB
+ ┗ 📁 apps
+   ┣ 📁 NomeApp1
+   ┃ ┣ 📄 boot.dol
+   ┃ ┣ 📄 meta.xml
+   ┃ ┗ 📄 icon.png
+   ┗ 📁 NomeApp2
+     ┣ 📄 boot.dol
+     ┣ 📄 meta.xml
+     ┗ 📄 icon.png
 ```
 
 `NomeApp1` e `NomeApp2` sono nomi provvisori. Non inserire più cartelle `apps` dentro la cartella `apps` stessa.
@@ -128,15 +128,17 @@ Puoi anche usare l'app [BootMii Config Editor](https://oscwii.org/library/app/Bo
 
 ::::
 
-:::: tab Wii mini
+:::: tab vWii/Wii mini
 
-## Installazione dell'Homebrew Channel su Wii mini
+## Installazione dell'Homebrew Channel su vWii e Wii mini
 
 Questa guida ti mostrerà come installare l'Homebrew Channel, che è dove esegui le applicazioni homebrew.
 
 ::: warning
 
 Anche se è possibile installare BootMii su Wii mini, è necessaria la saldatura di uno slot scheda SD. Ciò richiede lo smontaggio della console e l'uso di strumenti specializzati, pertanto non è consigliato.
+
+BootMii non deve essere installato su Wii U.
 
 :::
 
@@ -176,15 +178,15 @@ Nota: quando installi applicazioni homebrew sull'unità USB, la struttura delle 
 
 ```shell
 💾 Unità USB
-| ╸📁 apps
-    | ╸📁 NomeApp1
-        | ╸📄 boot.dol
-        | ╸📄 meta.xml
-        | ╸📄 icon.png
-    | ╸📁 NomeApp2
-        | ╸📄 boot.dol
-        | ╸📄 meta.xml
-        | ╸📄 icon.png
+ ┗ 📁 apps
+   ┣ 📁 NomeApp1
+   ┃ ┣ 📄 boot.dol
+   ┃ ┣ 📄 meta.xml
+   ┃ ┗ 📄 icon.png
+   ┗ 📁 NomeApp2
+     ┣ 📄 boot.dol
+     ┣ 📄 meta.xml
+     ┗ 📄 icon.png
 ```
 
 `NomeApp1` e `NomeApp2` sono nomi provvisori. Non inserire più cartelle `apps` dentro la cartella `apps` stessa.

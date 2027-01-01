@@ -1,10 +1,10 @@
 # NAND mentés készítése (Wii U)
 
-Annak érdekében, hogy megvédjük a Wii-odat egy permanens bricktől, ez az útmutató arra fog kérni, hogy készíts egy NAND mentést.
+This guide instructs you on how to create a NAND backup for the Wii U (whole console, not just vWii).
 
 ::: tip
 
-Ha már exploitoltad a Wii U-dat és csináltál NAND dumpot folytasd [A Homebrew Channel telepítésével](vwii-homebrew-channel).
+If you are attempting to mod the vWii and have already created a full Wii U NAND backup, proceed to [Installing the Homebrew Channel on vWii](vwii-homebrew-channel).
 
 :::
 
@@ -108,16 +108,6 @@ Biztosítsd hogy a Wii U-nak legyen internet hozzáférése ehhez a lépéshez, 
 
    ![](/images/vwii/nand-backup/backup-result.png)
 
-5. Töröld a fájlokat az SD kártyádról hely felszabadításához.
-
-6. Vedd ki az SD kártyád a számítógépedből, majd dugd vissza a Wii U konzolodba.
-
 ---
 
-::: tip
-
-**Most, hogy már van egy NAND mentésed, elkezdheted a Homebrew Channel telepítését a vWii Menu-be.**
-
-[Folytatás a HBC telepítésével →](vwii-homebrew-channel){.btn .btn-solid}
-
-:::
+[← Vissza a tartalomjegyzékhez](site-navigation){.btn .btn-solid}

@@ -1,6 +1,6 @@
 # Mise à jour du menu Wii vers la v4.3
 
-This tutorial will explain how to update your Wii Menu to version 4.3, if you have already homebrewed your Wii.
+This tutorial will explain how to update your Wii Menu to version 4.3 if you have already exploited your Wii.
 
 ::: warning
 

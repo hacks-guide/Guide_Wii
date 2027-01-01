@@ -4,7 +4,7 @@ LetterBomb è un exploit per Wii che viene eseguito tramite la Bacheca Wii.
 
 ::: info
 
-Per istruzioni su come formattare una scheda SD in modo corretto, vedi [questa guida](https://wiki.hacks.guide/wiki/Formatting_an_SD_card). È altamente consigliato controllarla a causa dei problemi di formattazione in FAT32.
+Per istruzioni su come formattare una scheda SD in modo corretto, vedi [questa guida](https://wiki.hacks.guide/wiki/Formatting_an_SD_card). Se hai problemi a formattare in FAT32, dovresti assolutamente controllarla.
 
 :::
 

@@ -10,9 +10,9 @@ Használhatod ugyanazt az SD kártyát, amit eredetileg a Wii U moddolásához h
 
 ::: warning
 
-Legyél biztos abban, hogy csináltál [egy NAND mentést](https://wiiu.hacks.guide/aroma/nand-backup) és telepítettél [Aroma Environment](https://aroma.foryour.cafe/)-et a Wii U-dra.
+If you haven't already, make sure you created a [Wii U NAND backup](wiiu-nand-dumper) and have the [Aroma Environment](https://aroma.foryour.cafe/) installed on your Wii U.
 
-Ha nincs Aromád telepítve, folytasd [Az Aroma telepítésével](https://wiiu.hacks.guide/aroma/getting-started) vagy [A vWii moddolása a Wii U oldal moddolása nélkül](wiiu-nand-dumper) oldallal.
+If you do not have Aroma installed, proceed to [Installing Aroma](https://wiiu.hacks.guide/aroma/getting-started) or, if you don't want to install Aroma, [Contentbomb](contentbomb).
 
 :::
 
@@ -55,7 +55,7 @@ Ha hibákapt kapsz, mint például FSOpenfile failed, FSGetMountSource failed, v
 
 :::
 
-Ha NINCS [PayloadLoader telepítve](https://wiiu.hacks.guide/aroma/installing-payloadloader.html), akkor a browser exploit-ot kell használnod az Aroma környzet indításához. Azon felhasználók számára, akik a teljesen moddolni akarják a Wii U-ukat, a következő lépéseket kell követni.
+Ha NINCS [PayloadLoader telepítve](https://wiiu.hacks.guide/aroma/installing-payloadloader.html), akkor a browser exploit-ot kell használnod az Aroma környzet indításához.
 
 1. Indítsd el az Internet Browser-t és navogált a `wiiuexploit.xyz` weboldalra.
 
@@ -131,8 +131,8 @@ Figyelj arra, hogy `apps` mappa a `wiiu` mappán belül (Wii U homebrew appokhoz
 
 ::: tip
 
-**Habár a BootMii nem telepíthető a vWii-re, a Priiloader fontos brick védelmet ad és telepítése nagyon ajánlott.**
+**Making a vWii-specific NAND backup at this point is highly recommended, as they can be used to recover from bricks.**
 
-[Folytatás a Priiloader telepítésével →](priiloader){.btn .btn-solid}
+[Folytatás a NAND mentés készítésével →](nand-backup){.btn .btn-solid}
 
 :::

@@ -1,6 +1,6 @@
 # Wii 메뉴 v4.3으로 업데이트
 
-이 자습서는 이미 Wii를 홈브류 한 경우 Wii 메뉴를 버전 4.3으로 업데이트하는 방법을 설명합니다.
+This tutorial will explain how to update your Wii Menu to version 4.3 if you have already exploited your Wii.
 
 ::: warning
 

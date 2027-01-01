@@ -14,8 +14,9 @@
 
 ::: info
 
-**Wii 온라인 서비스**
+**Wii Networking**
 
+- [A1277 Ethernet Flashing Guide](a1277-flasher)
 - [닌텐도 Wi-Fi 커넥션](nintendowfc)
 - [RTC 시간 설정](wiiconnect24#updating-rtc-clock)
 - [WiiConnect24](wiiconnect24)
@@ -27,6 +28,7 @@
 **개조 101 - 익스플로잇**
 
 - [BlueBomb](bluebomb)
+- [Contentbomb](contentbomb)
 - [FlashHax](flashhax)
 - [레거시 익스플로잇](legacy-exploits)
 - [LetterBomb](letterbomb)
@@ -43,7 +45,7 @@
 - [벽돌 개요](bricks)
 - [벽돌 방지](bricks#brick-prevention)
 - [cIOS](cios)
-- [Creating a NAND Backup (Wii)](nand-backup)
+- [Creating a NAND Backup (Wii and vWii)](nand-backup)
 - [홈브류 채널](hbc)
 - [ModMii](modmii)
 - [오픈 샵 채널](osc)
@@ -61,10 +63,9 @@
 **홈브류**
 
 - [Wii 게임 단축키 만들기](wiigsc)
-- [채널 덤프 방법 (WAD)](dump-wads)
-- [게임큐브/Wii 게임 덤프 방법](dump-games)
-- [게임큐브 백업 관리](gc-backups)
-- [Wii 백업 관리](wii-backups)
+- [Dumping Channels (WADs)](dump-wads)
+- [Dumping Wii and GameCube Games](dump-games)
+- [Managing Wii and GameCube Backups](backups)
 - [Priiloader 사용법](priiloader-usage)
 - [추천 홈브류](recommended-homebrew)
 - [저장 게임 전송](transfer-saves)

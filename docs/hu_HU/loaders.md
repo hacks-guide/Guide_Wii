@@ -43,13 +43,13 @@ Információ a WiiFlow Lite forwarderekről elérhető a [wiki.hacks.guide](http
 Az alábbiakban egy egyszerű WBFS-példa és egy osztott WBFS-példa látható. Egy WBFS-nek darabolni kell, ha 4 GB-nál nagyobb és a tároló eszköz FAT32-re formázott. A szoftverek, mint például a [TinyWiiBackupManager](backups#using-tinywiibackupmanager) el tudják ezt végezni és automatikusan megfelelő játék mappaszerkezetet állítanak be.
 
 ```shell
-💾SD kártya vagy USB drive:
+💾 SD Card or USB Drive
  ┗ 📂wbfs
-    ┣ 📂GameName [GameID]
-    ┃  ┗ 📜gameid.wbfs (a nem feldarabolt címekhez)
-    ┗ 📂GameName [GameID]
-       ┣ 📜gameid.wbfs
-       ┗ 📜gameid.wbf1
+   ┣ 📂GameName [GameID]
+   ┃ ┗ 📜gameid.wbfs (for non-split titles)
+   ┗ 📂GameName [GameID]
+     ┣ 📜gameid.wbfs
+     ┗ 📜gameid.wbf1
 ```
 
 ## WiiFlow Lite

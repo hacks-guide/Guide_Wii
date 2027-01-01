@@ -88,22 +88,22 @@ Please note that if you install Bootmii as boot2, your disc drive will flash ver
 
 ```shell
 💾 SD Card or USB Drive
-| ╸📁 apps
-    | ╸📁 AppName1
-        | ╸📄 boot.dol
-        | ╸📄 meta.xml
-        | ╸📄 icon.png
-    | ╸📁 AppName2
-        | ╸📄 boot.dol
-        | ╸📄 meta.xml
-        | ╸📄 icon.png
+ ┗ 📁 apps
+   ┣ 📁 AppName1
+   ┃ ┣ 📄 boot.dol
+   ┃ ┣ 📄 meta.xml
+   ┃ ┗ 📄 icon.png
+   ┗ 📁 AppName2
+     ┣ 📄 boot.dol
+     ┣ 📄 meta.xml
+     ┗ 📄 icon.png
 ```
 
 `AppName1`과 `AppName2`는 플레이스홀더 이름입니다. `apps` 폴더 자체 내에 여러 개의 `apps` 폴더를 중첩하지 않습니다.
 
 ### 자동 부팅
 
-BootMii를 boot2로 설치할 수 있었지만 Wii를 켤 때마다 BootMii 화면을 불러오고 싶지 않다면 시스템 메뉴로 자동 부팅하도록 설정할 수 있습니다. This will restore your console behavior to booting to the system menu instaed of to BootMii.
+BootMii를 boot2로 설치할 수 있었지만 Wii를 켤 때마다 BootMii 화면을 불러오고 싶지 않다면 시스템 메뉴로 자동 부팅하도록 설정할 수 있습니다. This will restore your console behavior to booting to the system menu instead of to BootMii.
 
 1. Open `SD:/bootmii/bootmii.ini` with a text editor.
 2. `#`을 삭제하여 `#AUTOBOOT=SYSMENU`를 `AUTOBOOT=SYSMENU`로 변경합니다.
@@ -128,15 +128,17 @@ Wii에서 [BootMii 구성 편집기](https://oscwii.org/library/app/BootMiiConfi
 
 ::::
 
-:::: tab Wii mini
+:::: tab vWii/Wii mini
 
-## Homebrew Channel Installation for Wii mini
+## Homebrew Channel Installation for vWii and Wii mini
 
 This guide instructs you on how to install the Homebrew Channel, which is where you will go to launch homebrew applications.
 
 ::: warning
 
 Wii 미니에 BootMii를 설치하는 것은 가능하지만, SD 카드 슬롯을 납땜해야 합니다. 이를 위해서는 Wii 미니를 열고 특수 도구를 사용해야 하므로 추천하지 않습니다.
+
+BootMii should not be installed on a Wii U.
 
 :::
 
@@ -158,7 +160,7 @@ Wii 미니에 BootMii를 설치하는 것은 가능하지만, SD 카드 슬롯�
 
    ![](/images/hackmii/hbc_install.png)
 
-5. 완료되면 '계속' 선택
+5. 완료되면 `계속`을 선택합니다.
 
    ![](/images/hackmii/hbc_install_ok.png)
 
@@ -176,15 +178,15 @@ Wii 미니에 BootMii를 설치하는 것은 가능하지만, SD 카드 슬롯�
 
 ```shell
 💾 USB Drive
-| ╸📁 apps
-    | ╸📁 AppName1
-        | ╸📄 boot.dol
-        | ╸📄 meta.xml
-        | ╸📄 icon.png
-    | ╸📁 AppName2
-        | ╸📄 boot.dol
-        | ╸📄 meta.xml
-        | ╸📄 icon.png
+ ┗ 📁 apps
+   ┣ 📁 AppName1
+   ┃ ┣ 📄 boot.dol
+   ┃ ┣ 📄 meta.xml
+   ┃ ┗ 📄 icon.png
+   ┗ 📁 AppName2
+     ┣ 📄 boot.dol
+     ┣ 📄 meta.xml
+     ┗ 📄 icon.png
 ```
 
 `AppName1`과 `AppName2`는 플레이스홀더 이름입니다. `apps` 폴더 자체 내에 여러 개의 `apps` 폴더를 중첩하지 않습니다.

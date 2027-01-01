@@ -45,11 +45,11 @@ Information on WiiFlow Lite forwarders can be found on [wiki.hacks.guide](https:
 ```shell
 💾 SD Card or USB Drive
  ┗ 📂wbfs
-    ┣ 📂GameName [GameID]
-    ┃  ┗ 📜gameid.wbfs (for non-split titles)
-    ┗ 📂GameName [GameID]
-       ┣ 📜gameid.wbfs
-       ┗ 📜gameid.wbf1
+   ┣ 📂GameName [GameID]
+   ┃ ┗ 📜gameid.wbfs (for non-split titles)
+   ┗ 📂GameName [GameID]
+     ┣ 📜gameid.wbfs
+     ┗ 📜gameid.wbf1
 ```
 
 ## WiiFlow Lite

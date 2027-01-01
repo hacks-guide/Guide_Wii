@@ -8,6 +8,16 @@ hero:
     src: /images/main-pages/home-page-feature.jpg
 ---
 
+::: info
+
+ℹ️ **New Exploit Notification**
+
+A new exploit was discovered recently for the Wii called [Contentbomb](contentbomb), and is now the primary recommended exploit for SD card users over [Wilbrand](wilbrand). It is faster, requires no unique console information, allows modding several consoles with the same SD card, and can be used on any console from version 2.0-4.3 on any region. It can additionally be used in vWii environments on any version for users who do not want to mod their Wii U in advance.
+
+No action is needed from users who have already modded their consoles, as all exploits target the same goal (launching the HackMii installer). This notice is temporary while users transition from using Wilbrand to Contentbomb, and will be removed in June 2027.
+
+:::
+
 ::: tip
 
 <span style="font-size: 16px;">:clock1: **Estimated Completion Time: 30 to 60 minutes**</span>
@@ -101,7 +111,7 @@ Bricks are rare and preventable on Nintendo Wii consoles. They typically do not 
 Other things you should avoid to help prevent bricking your console are:
 
 - Restoring NAND backups from other consoles; this will **IMMEDIATELY** brick your system
-- Installing cIOS packs like DARKCORP, which needlessly overrite IOS slots and can break your console's functionality
+- Installing cIOS packs like DARKCORP, which needlessly overwrite IOS slots and can break your console's functionality
 - Installing updates intended for another region, modifying system files, or region changing your console unless you know **exactly** what you are doing
 - Installing IOS intended for a specific console onto another; this will also result in an **immediate** brick in the worst case scenarios
 
@@ -150,11 +160,13 @@ Please consult [the storage FAQ](faq#storage-device-faq) for more information.
 
 The Wii is an aging console, and as such, may have difficulties connecting to modern wireless networks.
 
-Its network hardware is based on 802.11g (retroactively named Wi-Fi 3), which operates on the 2.4 GHz band. It also supports a maximum of WPA2-PSK (AES) personal network encryption. You must make sure your network supports these standards if you would like to use Wi-Fi with your Wii; please note that routers from Xfinity and Spectrum are known to be incompatible with these settings.
+Its network hardware is based on 802.11g (retroactively named Wi-Fi 3), which operates on the 2.4 GHz band. It also supports a maximum of WPA2-PSK (AES) personal network encryption. You must make sure your network supports these standards if you would like to use Wi-Fi with your Wii; please note that routers from Xfinity, Spectrum, and Cox are known to be incompatible with these settings.
+
+For LAN/Ethernet networking, we explicitly recommend using the Apple USB Ethernet Adapter (model A1277) as it is widely available on secondhand marketplaces like eBay, cheap, and able to be flashed for support on the Wii. We offer a comprehensive [reflashing guide](a1277-flasher) that only requires the adapter, a Chromium browser, and a PC.
 
 For the Wii U, vWii uses the internet settings set in the Wii U's main settings, but can be optionally separated with the [Wii VC Launch](https://hb-app.store/wiiu/WiiVCLaunch) Aroma plugin.
 
-Please consult [the network FAQ](faq#networking-faq) for more information.
+Please consult [the network FAQ](faq#networking-faq) for more information on the above.
 
 :::
 
@@ -169,11 +181,11 @@ It does **NOT** work with development Wiis, including models:
 - RVT-002 (green frontplate)
 - RVT-005 (red frontplate)
 
-More information about compatability for specific supported consoles is below.
+More information about compatibility for specific supported consoles is below.
 
 :::
 
-:::details Compatability with Korean Wiis
+:::details Compatibility with Korean Wiis
 
 Korean Wiis are fully supported by the guide and can be modded via normal procedures. Korean Wiis can also be region changed; for example, changed from `4.3K` to `4.3U` so that the console behaves like a North American unit.
 
@@ -183,7 +195,7 @@ If you are attempting to region change a Korean Wii and are unsure of the exact 
 
 :::
 
-:::details Compatability with vWii (Wii U Wii Mode)
+:::details Compatibility with vWii (Wii U Wii Mode)
 
 Wii mode on Wii U (called vWii in the homebrew community) is fully supported by the guide, however we recommend that you set up Aroma beforehand if it has not already been done. Visit [wiiu.hacks.guide](https://wiiu.hacks.guide) to learn more.
 
@@ -195,7 +207,7 @@ Make sure to use IOS and homebrew that are designed specifically for vWii in ord
 
 :::
 
-:::details Compatability with Wii mini
+:::details Compatibility with Wii mini
 
 Wii Mini is fully supported by the guide and has compatibility with most existing homebrew.
 

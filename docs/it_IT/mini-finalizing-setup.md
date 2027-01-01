@@ -4,7 +4,7 @@ Ora che l'Homebrew Channel, Priiloader, e i cIOS sono installati, finalizzeremo 
 
 ## Wii mini Ethernet Enable
 
-Wii mini Ethernet Enable è un'app homebrew che consente alla console di supportare gli adattatori Ethernet cablati e di connettersi a Internet. Solo gli adattatori col chipset `ASIX AX88772` sono supportati. Inoltre, le applicazioni homebrew che necessitano di una connessione a Internet richiederanno di un hub USB, dato che la console dispone di una sola porta USB.
+Wii mini Ethernet Enable è un'app homebrew che consente alla console di supportare gli adattatori Ethernet cablati e di connettersi a Internet. Solo gli adattatori col chipset `ASIX AX88772` o `ASIX AX88772A` sono supportati. Consigliamo l'uso dell'adattatore Ethernet USB di Apple (A1277) per l'intera famiglia Wii; maggiori informazioni sulle [domande frequenti sulla connettività di rete](faq#wired-networking). Inoltre, le applicazioni homebrew che necessitano di una connessione a Internet richiederanno di un hub USB, dato che la console dispone di una sola porta USB.
 
 ### Requisiti
 
@@ -98,6 +98,6 @@ Per poter utilizzare funzioni come WiiConnect24, è necessario accettare l'`Acco
 
 **Ora che la configurazione di Wii mini è terminata, puoi installare l'Open Shop Channel: una repository affidabile per le app homebrew che può essere navigata con o senza Wii mini.**
 
-[Continua con l'installazione di Open Shop Channel →](priiloader){.btn .btn-solid}
+[Continua con l'installazione di Open Shop Channel →](osc){.btn .btn-solid}
 
 :::

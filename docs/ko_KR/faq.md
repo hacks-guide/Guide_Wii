@@ -52,13 +52,13 @@ If you receive this error, your Internet or DNS server is having issues. 나중�
 
 #### FORE000006
 
-If you receive error FORE000006, your Wii's clock is likely set incorrectly. See [the RTC clock update guide](wiiconnect24#updating-rtc-clock) for instructions on how to properly sync it. If you continue to recieve this error, remove the Wii's clock battery (located on the bottom of the system behind a screw) for an hour and reinsert it. Then, set the Wii's clock to the correct time.
+If you receive error FORE000006, your Wii's clock is likely set incorrectly. See [the RTC clock update guide](wiiconnect24#updating-rtc-clock) for instructions on how to properly sync it. If you continue to receive this error, remove the Wii's clock battery (located on the bottom of the system behind a screw) for an hour and reinsert it. Then, set the Wii's clock to the correct time.
 
 ## 저장 장치 자주 묻는 질문
 
 ::: danger
 
-Flash drives are NOT recommended to be used on a Wii if possible because of their unpredicability and potential to become corrupt on the console. Using a USB flash drive may result in the following behavior:
+Flash drives are NOT recommended to be used on a Wii if possible because of their unpredictability and potential to become corrupt on the console. Using a USB flash drive may result in the following behavior:
 
 - Game backups failing to load
 - UI glitches in homebrew apps
@@ -148,24 +148,46 @@ Wii에서 드라이브를 사용하려면 외장형 SSD가 기존 하드 드라�
 
 ## 네트워킹 자주 묻는 질문
 
+### Wireless Networking
+
+::: warning
+
+We do not recommend using cellular hotspots except as a temporary solution, as they will not work reliably for online play (due to being placed behind CGNAT) and are generally inconsistent. Instead, look into one of the recommended solutions provided below.
+
+:::
+
 The Wii's wireless networking hardware supports the maximum standard of 802.11g on the 2.4 GHz band (retroactively named Wi-Fi 3), with a maximum security level of WPA2-PSK (AES). 따라서 Wii는 다음 액세스 포인트 (AP)에 연결할 수 없습니다.
 
 - WPA 엔터프라이즈 암호화 또는 WPA3만 적용하는 AP
 - WiFi 3와 이전 버전과 호환되지 않거나 5GHz 대역에서만 브로드캐스팅하는 AP
 - 기존 802.11b 또는 802.11g 속도를 지원하지 않는 AP (즉, 802.11n만 지원하는 AP)
 
-다음 설정과 호환되지 않는 라우터를 제공하는 것으로 알려진 ISP:
+The following ISPs known to provide routers incompatible with these settings:
 
 - Xfinity
 - Spectrum
 - Cox
 
-ISP에서 이러한 설정을 변경하지 못하게 하거나 현재 네트워크 하드웨어가 지원되지 않는 경우 몇 가지 옵션이 있습니다:
+If your ISP will not let you change these settings, or your current networking hardware is not supported, we have two recommended options:
 
-- 셀룰러 핫스팟을 사용해 봅니다. This is not recommended as a first choice as it often results in an unstable connection.
-- LAN 어댑터를 사용할 수 있습니다. `ASIX AX88772` 칩셋이 있어야 하거나 "Wii와 호환"되어야 합니다. 다음은 [Plugable에서 추천하는 LAN 어댑터](https://a.co/d/g8XvMDp)입니다.
-  - 참고로, 칩셋의 변형 모델 (예: `ASIX AX88772E`)은 Wii와 호환되지 않습니다.
-- 혹은 보조 라우터를 구매해서 메시처럼 이미 가지고 있는 네트워크를 계속 사용할 수도 있습니다. 위의 기준을 충족하는 저렴한 라우터 (예: Linksys WRT54G)라면 모두 작동합니다.
+- LAN 어댑터를 사용할 수 있습니다. See [the below section](#wired-networking) for more information.
+- 혹은 보조 라우터를 구매해서 메시처럼 이미 가지고 있는 네트워크를 계속 사용할 수도 있습니다. We recommend using GL.iNet travel routers like the [Mango V2](https://www.amazon.com/GL-iNET-GL-MT300N-V2-Repeater-300Mbps-Performance/dp/B073TSK26W) and the [Opal](https://www.amazon.com/GL-iNet-GL-SFT1200-Secure-Travel-Router/dp/B09N72FMH5), as they are tested and known to support the Wii's networking hardware.
+
+### Wired Networking
+
+The Wii, Wii U, and Wii mini are all capable of utilizing a 10/100 Ethernet adapter through an available USB 2.0 port on the console. Specifically, these LAN adapters must have the `ASIX AX88772` or `ASIX AX88772A` chipset; later variants of the chipset such as the `ASIX AX88772C/D/E` will not work.
+
+We explicitly recommend the Apple USB Ethernet Adapter (model A1277) for three reasons:
+
+- It is widely available, as it was produced in the millions over its several year long production run.
+- It is cheap, ranging anywhere in cost from $5-12 typically.
+- While not immediately compatible with the Wii, it can be easily reflashed to support it.
+
+These adapters cannot be bought new from storefronts like Walmart or Amazon, but they can be bought on secondhand marketplaces like eBay by simply searching up the model number. We have a [reflashing guide](a1277-flasher) available for the A1277 with up-to-date instructions for Windows/macOS/Linux.
+
+Please note that the Wii mini MUST have Ethernet support re-enabled as it is not available from factory defaults. Please see the [Ethernet enable](mini-finalizing-setup#wii-mini-ethernet-enable) guide to restore support.
+
+### Additional Information
 
 Wii U의 경우, vWii는 Wii U의 기본 설정에서 설정된 인터넷 설정을 사용하지만, `Wii VC 실행` 아로마 플러그인을 사용하여 선택적으로 분리할 수 있습니다.
 

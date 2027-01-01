@@ -14,8 +14,9 @@
 
 ::: info
 
-**Wii Online szolgáltatások**
+**Wii Networking**
 
+- [A1277 Ethernet Flashing Guide](a1277-flasher)
 - [Nintendo Wi-Fi Connection](nintendowfc)
 - [Az RTC Time beállítása](wiiconnect24#updating-rtc-clock)
 - [WiiConnect24](wiiconnect24)
@@ -27,6 +28,7 @@
 **Moddolás 101 - Exploit-ok**
 
 - [BlueBomb](bluebomb)
+- [Contentbomb](contentbomb)
 - [FlashHax](flashhax)
 - [Legacy Exploit-ok](legacy-exploits)
 - [LetterBomb](letterbomb)
@@ -43,7 +45,7 @@
 - [Brick áttekintés](bricks)
 - [Brick megelőzés](bricks#brick-prevention)
 - [cIOS](cios)
-- [NAND mentés készítése (Wii)](nand-backup)
+- [Creating a NAND Backup (Wii and vWii)](nand-backup)
 - [Homebrew Channel](hbc)
 - [ModMii](modmii)
 - [Open Shop Channel](osc)
@@ -61,10 +63,9 @@
 **Homebrew**
 
 - [Wii játék shortcut-ok létrehozása](wiigsc)
-- [Hogyan dumpoljak Channel-eket (WAD-okat)](dump-wads)
-- [Hogyan dumpolj GameCube/Wii játékokat](dump-games)
-- [A GameCube mentések kezelése](gc-backups)
-- [A Wii mentések kezelése](wii-backups)
+- [Dumping Channels (WADs)](dump-wads)
+- [Dumping Wii and GameCube Games](dump-games)
+- [A Wii és GameCube mentések kezelése](backups)
 - [Priiloader használat](priiloader-usage)
 - [Ajánlott Homebrew](recommended-homebrew)
 - [Játék mentések átvitele](transfer-saves)

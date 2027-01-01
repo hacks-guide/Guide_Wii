@@ -22,7 +22,7 @@ I brick possono essere prevenuti imparando a riconoscere le cause che li provoca
 |             Installare homebrew sconosciuti             |                                                                                 Gli homebrew sono creati da personi esistenti per diverse ragioni. Ci sono stati precedenti di homebrew dannosi creati per Wii, anche se è altamente improbabile che li troverai. Consigliamo di installare gli homebrew esclusivamente da [Open Shop Channel](osc), in quanto vengono sottoposti a controlli di dicurezza e sono conformi a uno standard di qualità.                                                                                 |
 |               Eseguire homebrew pericolosi              |                                                                                                                       Gli homebrew possono essere pericolosi non solo quando sono creati maliziosamente, ma anche perché possono modificare la console; questi tipi di software dovrebbero essere usati solo da utenti esperti. Questo include homebrew come **AnyTitle Deleter**, **AnyRegion Changer**, **KoreanKii** e altri.                                                                                                                      |
 |             Sbagliare a installare forwarder            |                                                                                                                                                                    I forwarder possono causare un [brick dal banner](#banner-brick) se creati male. Fai attenzione a ciò che installi, e assicurati di avere [Priiloader](priiloader) installato nel caso qualcosa andasse storto.                                                                                                                                                                    |
-|             Sbagliare a spegnere la console             |                                                     Non spegnere la console durante determinati processi, come durante il ripristino di un backup della NAND da BootMii. Consigliamo di posticipare queste modifiche alla console in caso di instabilità dell'elettricità (es: durante una tempesta o durante una serie di blackout). Nel peggiore dei casi, le interruzioni di corrente possono portare a un [brick totale](#low-level-brick).                                                    |
+|             Sbagliare a spegnere la console             |                                                            Non spegnere la console durante determinati processi, come durante il ripristino di un backup della NAND da BootMii. Consigliamo di posticipare queste modifiche alla console in caso di instabilità dell'elettricità (come durante una tempesta o durante una serie di blackout). Nel peggiore dei casi, le interruzioni di corrente possono portare a un [brick totale](#low-level-brick).                                                            |
 
 In qualsiasi caso, dovresti assolutamente:
 
@@ -75,8 +75,8 @@ La tabella seguente utilizza la seguente codifica dei colori per le possibili so
 | 🟩 O 🟦<br>[Brick dal banner (menu Wii inaccessibile)](#banner-brick) |                                                                                 Dopo aver premuto `A` nella schermata di salute e sicurezza, non appare nulla. Questo è successo dopo aver installato un WAD.                                                                                |
 |                        🟩 O 🟦<br>[Brick dalla mail](#mail-brick)                        |                                   Dopo aver premuto `A` nella schermata di salute e sicurezza, non appare nulla. Questo è successo a caso, MA puoi accedere alla modalità di manutenzione tenendo premuto `+` e `-` nella schermata di salute e sicurezza.                                   |
 |                           🟦<br>[Brick dal tema](#theme-brick)                           |                                                                                Dopo aver premuto `A` nella schermata di salute e sicurezza, non appare nulla. Questo è successo dopo aver installato un tema.                                                                                |
-|                  🟦<br>[Brick dal menu Wii/Opera](#wii-menuopera-brick)                  |                                                                                                                  La console si avvia, ma vedi subito un errore che ricorda il browser Opera.                                                                                                                 |
-|                       🟨<br>[Errore 003](#koreankiierror-003-brick)                      |                                                                                                                 La console si avvia, ma vedi un messaggio `Error:003 unauthorized device has been detected.`                                                                                                                 |
+|                🟦<br>[Brick dal menu Wii/Opera](#wii-menu-and-opera-brick)               |                                                                                                                  La console si avvia, ma vedi subito un errore che ricorda il browser Opera.                                                                                                                 |
+|                    🟨<br>[Errore 003](#koreankii-and-error-003-brick)                    |                                                                                                                 La console si avvia, ma vedi un messaggio `Error:003 unauthorized device has been detected.`                                                                                                                 |
 |                            🟨<br>[Brick dall'IOS](#ios-brick)                            |                                                                                           La console si avvia, ma non succede nulla; rimane su uno schermo nero. BootMii come boot2 è accessibile.                                                                                           |
 |                           🟥<br>[Brick dal Wi-Fi](#wi-fi-brick)                          | La console si avvia, ma non succede nulla; rimane su uno schermo nero. Può essere accesa con un telecomando Wii e la modalità di recupero è raggiungibile. BootMii come boot2 è inaccessibile. **Comune su Wii mini dopo aver installato degli IOS errati**. |
 |                      🟥<br>[Brick a basso livello](#low-level-brick)                     |                               La console si avvia, ma non succede nulla; rimane su uno schermo nero. Non può essere accesa con un telecomando Wii. La modalità di recupero è inaccessibile. BootMii come boot2 è inaccessibile.                              |
@@ -97,10 +97,6 @@ Navigando nelle Impostazioni console Wii, ricevi un errore dal browser Opera con
 
 Un semibrick si verifica quando viene installato un menu Wii o un tema di regione diversa. Poiché le Impostazioni console Wii vengono caricate come pagine HTML tramite Opera, i temi spesso li sostituiscono e li mettono in cartelle diverse; essenzialmente portando a un errore `404 Not Found` (404 Non Trovato) ma nella forma di un brick.
 
-<!--What does this pull request do? Why is it needed?-->
-
-**Descrizione**
-
 ![](/images/bricks/semibrick.png)
 
 #### Soluzioni
@@ -112,6 +108,8 @@ Se ciò è stato causato da un tema che hai installato, usa [csm-installer](them
 Se ciò è stato causato da un WAD del menu Wii che hai installato, usa [NUSGet](https://github.com/NinjaCheetah/NUSGet) per riottenere il menu Wii originale. **Fai attenzione quando scarichi il WAD del menu Wii**. Assicurati di scegliere la stessa versione con la regione corretta.
 
 Se sei nel corso di un cambio di regione, usa [ARC-ME](https://github.com/modmii/Any-Region-Changer-ModMii-Edition/releases) per impostare automaticamente tutte le impostazioni in modo che corrispondano al menu Wii.
+
+Se non è possibile accedere né all'Homebrew Channel né a Priiloader, usa [Contentbomb](contentbomb) per rieseguire l'Hackmii Installer o un homebrew a scelta.
 
 :::
 
@@ -179,7 +177,7 @@ Per risolvere questo problema, apri l'Homebrew Channel tramite Priiloader o Boot
 
 :::
 
-### Brick dal menu Wii/Opera (Wii Menu/Opera brick)
+### Brick dal menu Wii e Opera (Wii Menu and Opera brick)
 
 ::: details
 
@@ -205,7 +203,7 @@ Alternativamente, puoi provare con la [Recovery Mode](recovery-mode).
 
 :::
 
-### Brick da KoreanKii/errore 003 (KoreanKii/error 003 brick)
+### Brick da KoreanKii e errore 003 (KoreanKii and error 003 brick)
 
 ::: details
 

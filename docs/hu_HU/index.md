@@ -8,6 +8,16 @@ hero:
     src: /images/main-pages/home-page-feature.jpg
 ---
 
+::: info
+
+ℹ️ **New Exploit Notification**
+
+A new exploit was discovered recently for the Wii called [Contentbomb](contentbomb), and is now the primary recommended exploit for SD card users over [Wilbrand](wilbrand). It is faster, requires no unique console information, allows modding several consoles with the same SD card, and can be used on any console from version 2.0-4.3 on any region. It can additionally be used in vWii environments on any version for users who do not want to mod their Wii U in advance.
+
+No action is needed from users who have already modded their consoles, as all exploits target the same goal (launching the HackMii installer). This notice is temporary while users transition from using Wilbrand to Contentbomb, and will be removed in June 2027.
+
+:::
+
 ::: tip
 
 <span style="font-size: 16px;">:clock1: **Becsült befejezési idő: 30–60 perc**</span>
@@ -101,7 +111,7 @@ A brickelődés ritka és megelőzhető a Nintendo Wii konzolokon. Általában c
 A konzol brickelődésének elkerülése érdekében kerülnöd kell a következőket is:
 
 - Más konzolokról származó NAND-biztonsági másolatok visszaállítása; ez **AZONNAL** tönkreteszi a rendszeredet
-- Olyan cIOS-csomagok telepítése, mint a DARKCORP, amelyek feleslegesen írják felül az IOS-slotokat, és tönkretehetik a konzol működését
+- Installing cIOS packs like DARKCORP, which needlessly overwrite IOS slots and can break your console's functionality
 - Más régió számára szánt frissítések telepítése, a rendszerfájlok módosítása vagy a konzol régióváltása, hacsak nem tudod **pontosan**, mit csinálsz
 - Egy adott konzolra szánt IOS telepítése egy másikra; ez a legrosszabb esetben szintén **azonnali** tönkremenetelt eredményez
 
@@ -150,11 +160,13 @@ További információkért tekintse meg [a tárolási GYIK](faq#storage-device-f
 
 A Wii egy öregedő konzol, és így problémái vannak a modern vezetéknélküli hálózatokhoz csatlakozással.
 
-A hálózati hardvere a 802.11g (visszamenőlegesen Wi-Fi 3-kén nevezett) szabványon alapul, amely a 2,4 GHz-es sávban működik. Emellett támogatja a WPA2-PSK (AES) személyes hálózati titkosítást is. Ha a Wii-vel szeretnél Wi-Fi-t használni, akkor győződj meg arról, hogy a hálózatod támogatja-e ezeket a szabványokat; kérjük, vedd figyelembe, hogy az Xfinity és a Spectrum útválasztói ismert módon nem kompatibilisek ezekkel a beállításokkal.
+A hálózati hardvere a 802.11g (visszamenőlegesen Wi-Fi 3-kén nevezett) szabványon alapul, amely a 2,4 GHz-es sávban működik. Emellett támogatja a WPA2-PSK (AES) személyes hálózati titkosítást is. You must make sure your network supports these standards if you would like to use Wi-Fi with your Wii; please note that routers from Xfinity, Spectrum, and Cox are known to be incompatible with these settings.
+
+For LAN/Ethernet networking, we explicitly recommend using the Apple USB Ethernet Adapter (model A1277) as it is widely available on secondhand marketplaces like eBay, cheap, and able to be flashed for support on the Wii. We offer a comprehensive [reflashing guide](a1277-flasher) that only requires the adapter, a Chromium browser, and a PC.
 
 A Wii U esetében a vWii a Wii U fő beállításaiban megadott internetbeállításokat használja, de opcionálisan szétválasztható a [Wii VC Launch](https://hb-app.store/wiiu/WiiVCLaunch) Aroma plugin segítségével.
 
-További információkért tekintsd meg [a hálózati GYIK](faq#networking-faq)-et.
+Please consult [the network FAQ](faq#networking-faq) for more information on the above.
 
 :::
 
@@ -169,11 +181,11 @@ Ez az útmutató működik a polcról megvehető kereskedelmi Wii-okkal, beleér
 - RVT-002 (zöld előlap)
 - RVT-005 (piros előlap)
 
-Az egyes támogatott konzolokkal való kompatibilitásról további információk az alábbiakban találhatók.
+More information about compatibility for specific supported consoles is below.
 
 :::
 
-:::details Kompatibilitás a koreai Wii-kkel
+:::details Compatibility with Korean Wiis
 
 A koreai Wii-k teljes mértékben támogatottak az útmutatóban, és a szokásos eljárásokkal módosíthatók. A koreai Wii-k régiója is megváltoztatható; például 4.3 K-ról 4.3 U-ra, így a konzol úgy viselkedik, mint egy észak-amerikai példány.
 
@@ -183,7 +195,7 @@ Ha koreai Wii régióváltását próbálod meg, de nem vagy biztos a pontos elj
 
 :::
 
-:::details Kompatibilitás a vWii-vel (Wii U Wii mód)
+:::details Compatibility with vWii (Wii U Wii Mode)
 
 A Wii U-n elérhető Wii-mód (amelyet a homebrew-közösségben vWii-nek neveznek) teljes mértékben támogatott az útmutatóban, azonban azt javasoljuk, hogy előzetesen telepítsd az Aroma programot, ha még nem tetted meg. További információkért látogass el a [wiiu.hacks.guide](https://wiiu.hacks.guide) oldalra.
 
@@ -195,7 +207,7 @@ Legyél biztos abban olyan IOS-t és homebrew-ot használsz, ami kifejezetten a 
 
 :::
 
-:::details Kompatibilitás a Wii mini-vel
+:::details Compatibility with Wii mini
 
 A Wii Mini az útmutató által teljesen támogatott, és kompatibilis a legtöbb létező homebrew-val.
 

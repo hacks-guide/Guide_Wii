@@ -2,9 +2,11 @@
 outline: false
 ---
 
-# NAND mentés készítése (Wii)
+# Creating a NAND Backup (Wii and vWii)
 
-Annak érdekében, hogy megvédjük a Wii-odat egy permanens bricktől az az útmutató arra fog kérni, hogy készíts egy NAND mentést. A legtöbb felhasználó a **nanddumper@ios** válassza, a **BootMii**-vel mint pót opcióval, ha a felhasználó SD kártyát használ.
+In order to protect your Wii from permanent bricks, this guide will instruct you on how to create a NAND backup. A legtöbb felhasználó a **nanddumper@ios** válassza, a **BootMii**-vel mint pót opcióval, ha a felhasználó SD kártyát használ.
+
+vWii users will always want to use **nanddumper@ios**.
 
 :::details A NAND mentés importálása a Dolphin Emulátorba
 

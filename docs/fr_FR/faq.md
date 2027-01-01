@@ -52,13 +52,13 @@ If you receive this error, your Internet or DNS server is having issues. Réessa
 
 #### FORE000006
 
-If you receive error FORE000006, your Wii's clock is likely set incorrectly. See [the RTC clock update guide](wiiconnect24#updating-rtc-clock) for instructions on how to properly sync it. If you continue to recieve this error, remove the Wii's clock battery (located on the bottom of the system behind a screw) for an hour and reinsert it. Then, set the Wii's clock to the correct time.
+If you receive error FORE000006, your Wii's clock is likely set incorrectly. See [the RTC clock update guide](wiiconnect24#updating-rtc-clock) for instructions on how to properly sync it. If you continue to receive this error, remove the Wii's clock battery (located on the bottom of the system behind a screw) for an hour and reinsert it. Then, set the Wii's clock to the correct time.
 
 ## Les périphériques de stockage
 
 ::: danger
 
-Flash drives are NOT recommended to be used on a Wii if possible because of their unpredicability and potential to become corrupt on the console. Using a USB flash drive may result in the following behavior:
+Flash drives are NOT recommended to be used on a Wii if possible because of their unpredictability and potential to become corrupt on the console. Using a USB flash drive may result in the following behavior:
 
 - Game backups failing to load
 - UI glitches in homebrew apps
@@ -148,24 +148,46 @@ For the purpose of using a drive with a Wii, external SSDs are often more expens
 
 ## Networking FAQ
 
+### Wireless Networking
+
+::: warning
+
+We do not recommend using cellular hotspots except as a temporary solution, as they will not work reliably for online play (due to being placed behind CGNAT) and are generally inconsistent. Instead, look into one of the recommended solutions provided below.
+
+:::
+
 The Wii's wireless networking hardware supports the maximum standard of 802.11g on the 2.4 GHz band (retroactively named Wi-Fi 3), with a maximum security level of WPA2-PSK (AES). Therefore, the Wii will NOT be able to connect to the following access points (APs):
 
 - APs enforcing WPA enterprise encryption, or WPA3 only
 - APs not backwards compatible with WiFi 3, or broadcasting only on the 5 GHz band
 - APs not supporting legacy 802.11b or 802.11g rates (i.e. APs supporting only 802.11n)
 
-ISPs known to provide routers incompatible with these settings:
+The following ISPs known to provide routers incompatible with these settings:
 
 - Xfinity
 - Spectrum
 - Cox
 
-If your ISP will not let you change these settings, or your current networking hardware is not supported, you have a few options:
+If your ISP will not let you change these settings, or your current networking hardware is not supported, we have two recommended options:
 
-- You can try to use a cellular hotspot. This is not recommended as a first choice as it often results in an unstable connection.
-- You can use a LAN adapter. It must have the `ASIX AX88772` chipset or say “compatible with Wii”. Here is a [recommended LAN adapter by Plugable](https://a.co/d/g8XvMDp).
-  - Note that variants of the chipset (eg. `ASIX AX88772E`) **will not work** with the Wii.
-- Alternatively, you can buy a secondary router and continue to use the network you already have, like a mesh. Any cheap router meeting the above standards (such as the Linksys WRT54G) will work.
+- You can use a LAN adapter. See [the below section](#wired-networking) for more information.
+- Alternatively, you can buy a secondary router and continue to use the network you already have, like a mesh. We recommend using GL.iNet travel routers like the [Mango V2](https://www.amazon.com/GL-iNET-GL-MT300N-V2-Repeater-300Mbps-Performance/dp/B073TSK26W) and the [Opal](https://www.amazon.com/GL-iNet-GL-SFT1200-Secure-Travel-Router/dp/B09N72FMH5), as they are tested and known to support the Wii's networking hardware.
+
+### Wired Networking
+
+The Wii, Wii U, and Wii mini are all capable of utilizing a 10/100 Ethernet adapter through an available USB 2.0 port on the console. Specifically, these LAN adapters must have the `ASIX AX88772` or `ASIX AX88772A` chipset; later variants of the chipset such as the `ASIX AX88772C/D/E` will not work.
+
+We explicitly recommend the Apple USB Ethernet Adapter (model A1277) for three reasons:
+
+- It is widely available, as it was produced in the millions over its several year long production run.
+- It is cheap, ranging anywhere in cost from $5-12 typically.
+- While not immediately compatible with the Wii, it can be easily reflashed to support it.
+
+These adapters cannot be bought new from storefronts like Walmart or Amazon, but they can be bought on secondhand marketplaces like eBay by simply searching up the model number. We have a [reflashing guide](a1277-flasher) available for the A1277 with up-to-date instructions for Windows/macOS/Linux.
+
+Please note that the Wii mini MUST have Ethernet support re-enabled as it is not available from factory defaults. Please see the [Ethernet enable](mini-finalizing-setup#wii-mini-ethernet-enable) guide to restore support.
+
+### Additional Information
 
 For the Wii U, vWii uses the internet settings set in the Wii U's main settings, but can be optionally separated with the `Wii VC Launch` Aroma plugin.
 

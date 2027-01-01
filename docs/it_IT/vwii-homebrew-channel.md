@@ -10,9 +10,9 @@ Per questo processo, è possibile utilizzare la stessa scheda SD usata inizialme
 
 ::: warning
 
-Se non l'hai già fatto, assicurati di aver creato un [backup della NAND](https://wiiu.hacks.guide/aroma/nand-backup) e avere installato l'[ambiente di Aroma](https://aroma.foryour.cafe/) su Wii U.
+Se non l'hai già fatto, assicurati di aver creato un [backup della NAND Wii U](wiiu-nand-dumper) e avere installato l'[ambiente di Aroma](https://aroma.foryour.cafe/).
 
-Se non l'hai installato, procedi con l'[installare Aroma](https://wiiu.hacks.guide/aroma/getting-started) o [modificare vWii senza modificare Wii U](wiiu-nand-dumper).
+Se non hai Aroma installato, procedi a [Installare Aroma](https://wiiu.hacks.guide/aroma/getting-started) o, se non vuoi installarlo, [Contentbomb](contentbomb).
 
 :::
 
@@ -55,7 +55,7 @@ Se ricevi errori come "FSOpenfile failed", "FSGetMountSource failed", o "SD Moun
 
 :::
 
-Se NON hai [PayloadLoader](https://wiiu.hacks.guide/aroma/installing-payloadloader.html) installato, dovrai usare l'exploit del browser per avviare l'ambiente di Aroma. Per chi non vuole modificare completamente la propria console Wii U, seguite i seguenti passaggi.
+Se NON hai [PayloadLoader](https://wiiu.hacks.guide/aroma/installing-payloadloader.html) installato, dovrai usare l'exploit del browser per avviare l'ambiente di Aroma.
 
 1. Apri il Browser Internet e naviga sul sito `wiiuexploit.xyz`.
 
@@ -131,8 +131,8 @@ Nota che la cartella `apps` all'interno della cartella `wiiu` (per le app homebr
 
 ::: tip
 
-**Anche se BootMii non può essere installato su vWii, Priiloader aggiunge un livello cruciale di protezione dai brick e la sua installazione è altamente consigliata.**
+**Fare un backup della NAND specifico per vWii a questo punto è altamente consigliato, in quanto possono essere usati per recuperarsi da un brick.**
 
-[Continua con l'installazione di Priiloader →](priiloader){.btn .btn-solid}
+[Continua col creare un backup della NAND →](nand-backup){.btn .btn-solid}
 
 :::

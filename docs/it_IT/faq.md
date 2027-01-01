@@ -148,24 +148,46 @@ Se si intende utilizzare un'unità USB su Wii, gli SSD sono spesso più costosi 
 
 ## Connettività di rete
 
+### Reti wireless
+
+::: warning
+
+Non consigliamo l'uso di hotspot cellulari se non come soluzione temporanea, in quanto non funzionano in modo affidabile e consistente per il gioco online (a causa di essere posizionati dietro il CGNAT). Invece, guarda una delle soluzioni consigliate qui elencate.
+
+:::
+
 L'hardware di rete wireless di Wii supporta lo standard massimo 802.11g su banda 2,4 GHz (retroattivamente chiamato Wi-Fi 3) con un livello di sicurezza massimo WPA2-PSK (AES). Pertanto, la console NON sarà in grado di connettersi ai seguenti punti di accesso (AP):
 
 - AP che forzano la crittografia WPA Enterprise o WPA3
 - AP non retrocompatibili con WiFi 3 o che trasmettono solo sulla banda a 5 GHz
 - AP che non supportano 802.11b o 802.11g (es. quelle che supportano solo 802.11n)
 
-ISP americani noti per fornire router incompatibili con queste impostazioni:
+I seguenti ISP americani sono noti per fornire router incompatibili con queste impostazioni:
 
 - Xfinity
 - Spectrum
 - Cox
 
-Se il tuo ISP non permette di modificare queste impostazioni o se l'hardware di rete attuale non è supportato, hai alcune opzioni:
+Se il tuo ISP non permette di modificare queste impostazioni, o se l'hardware di rete attuale non è supportato, abbiamo due raccomandazioni:
 
-- Puoi provare a utilizzare un hotspot del cellulare. Generalmente non è consigliato come prima scelta in quanto spesso risulta in una connessione instabile.
-- Puoi usare un adattatore LAN. Deve avere il chipset `ASIX AX88772` o la dicitura “compatibile con Wii”. Qui un [adattatore LAN consigliato da Plugable](https://a.co/d/g8XvMDp).
-  - Nota che le varianti del chipset (ad esempio `ASIX AX88772E`) **non funzioneranno**.
-- In alternativa, puoi acquistare un router secondario e continuare a usare la rete che hai già. Qualsiasi router economico che soddisfi gli standard sopracitati funzionerà.
+- Puoi usare un adattatore LAN. Vedi [la sezione sottostante](#wired-networking) per maggiori informazioni.
+- In alternativa, puoi acquistare un router secondario e continuare a usare la rete che hai già. Consigliamo di usare router di viaggio GL.iNet come [Mango V2](https://www.amazon.com/GL-iNET-GL-MT300N-V2-Repeater-300Mbps-Performance/dp/B073TSK26W) e [Opal](https://www.amazon.com/GL-iNet-GL-SFT1200-Secure-Travel-Router/dp/B09N72FMH5), in quanto sono stati testati e conosciuti per supportare l'hardware di rete di Wii.
+
+### Reti cablate
+
+Wii, Wii U e Wii mini sono tutte in grado di utilizzare un adattatore Ethernet 10/100 attraverso una porta USB 2.0 della console. Nello specifico, questi adattatori LAN devono avere il chipset `ASIX AX88772` o `ASIX AX88772A`; le varianti successive come `ASIX AX88772C/D/E` non funzioneranno.
+
+Consigliamo esplicitamente l'adattatore Ethernet USB di Apple (modello A1277) per tre motivi:
+
+- È ampiamente disponibile, in quanto ne sono stati prodotti migliaia nel corso degli anni.
+- Costa poco, tipicamente intorno ai 5-12€.
+- Seppur non compatibile immediatamente con la console Wii, può essere riflashata per supportarla.
+
+Questi adattatori non possono essere acquistati nuovi da negozi come Unieuro, Euronics o Amazon, ma è possibile trovarli su mercati di seconda mano come eBay semplicemente cercando il numero del modello. È disponibile una [guida per il reflash](a1277-flasher) dell'A1277 con istruzioni aggiornate per Windows/macOS/Linux.
+
+Nota che Wii mini DEVE avere il supporto Ethernet riabilitato in quanto non è disponibile per impostazioni di fabbrica. Vedi la guida per [Ethernet Enable](mini-finalizing-setup#wii-mini-ethernet-enable) per ripristinarlo.
+
+### Informazioni aggiuntive
 
 Per Wii U, vWii utilizza le impostazioni Internet impostate nelle impostazioni di Wii U, ma può essere opzionalmente separato tramite il plugin di Aroma `Wii VC Launch`.
 

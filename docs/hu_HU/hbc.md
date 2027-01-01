@@ -87,23 +87,23 @@ Az útmutató befejezése után képes leszel homebrew alkalmazásokat futtatni 
 Megjegyzés: Ha homebrew alkalmazásokat telepítesz SD kártyára vagy USB drive-ra, a könyvtárfelépítésed így kell, hogy kinézzen:
 
 ```shell
-💾 SD kártya vagy pendrive
-| ╸📁 apps
-    | ╸📁 EgyikAlkalmazás
-        | ╸📄 boot.dol
-        | ╸📄 meta.xml
-        | ╸📄 icon.png
-    | ╸📁 MásikAlkalmazás
-        | ╸📄 boot.dol
-        | ╸📄 meta.xml
-        | ╸📄 icon.png
+💾 SD Card or USB Drive
+ ┗ 📁 apps
+   ┣ 📁 AppName1
+   ┃ ┣ 📄 boot.dol
+   ┃ ┣ 📄 meta.xml
+   ┃ ┗ 📄 icon.png
+   ┗ 📁 AppName2
+     ┣ 📄 boot.dol
+     ┣ 📄 meta.xml
+     ┗ 📄 icon.png
 ```
 
 `AppName1` és `AppName2` helyfoglaló nevek. Az `apps` mappában ne hozz létre egy másik `apps` nevű mappát.
 
 ### Automatikus indítás
 
-Ha képes voltál boot2 alá telepíteni a BootMiit és nem szeretnéd, hogy bekapcsoláskor a konzol mindig a BootMii-képernyőt mutassa, lehetőséged van azt automatikusan a rendszermenübe indítani. Ez visszaállítja a konzolod azon tulajdonságát, hogy a rendszer menübe bootoljon a BootMii helyett.
+Ha képes voltál boot2 alá telepíteni a BootMiit és nem szeretnéd, hogy bekapcsoláskor a konzol mindig a BootMii-képernyőt mutassa, lehetőséged van azt automatikusan a rendszermenübe indítani. This will restore your console behavior to booting to the system menu instead of to BootMii.
 
 1. Nyisd meg az `SD:/bootmii/bootmii.ini` fájlt egy szövegeditorral.
 2. Módosítsd az `#AUTOBOOT=SYSMENU`-t `AUTOBOOT=SYSMENU` -re a `#` törlésével.
@@ -128,15 +128,17 @@ Használhatod a [BootMii Config Editor](https://oscwii.org/library/app/BootMiiCo
 
 ::::
 
-:::: tab Wii mini
+:::: tab vWii/Wii mini
 
-## Homebrew Channel telepítés a Wii mini-hez
+## Homebrew Channel Installation for vWii and Wii mini
 
 Ez az útmutató bemutatja, hogyan telepíthed a Homebrew Channel-t, ahova menned kell, ha homebrew alkalmazásokat indítanál.
 
 ::: warning
 
 Ugyan egy Wii minire is lehetséges telepíteni a BootMiit, de egy SD kártya-olvasó felhegesztését igényli. Ehhez különleges szerszámokkal kell kinyitnod a Wii minidet, ezért nem ajánlott.
+
+BootMii should not be installed on a Wii U.
 
 :::
 
@@ -158,7 +160,7 @@ Ugyan egy Wii minire is lehetséges telepíteni a BootMiit, de egy SD kártya-ol
 
    ![](/images/hackmii/hbc_install.png)
 
-5. Miután befejeződött, nyomd meg a `Continue` gombot
+5. Miután befejeződött, nyomd meg a `Continue` gombot.
 
    ![](/images/hackmii/hbc_install_ok.png)
 
@@ -175,16 +177,16 @@ Most már tudod használni a Homebrew Channel-t arra, hogy homebrew appokat ind�
 Megjegyzés: Ha homebrew alkalmazásokat telepítesz az USB drive-odra, a könyvtárfelépítésed így kell, hogy kinézzen:
 
 ```shell
-💾 USB drive
-| ╸📁 apps
-    | ╸📁 AppName1
-        | ╸📄 boot.dol
-        | ╸📄 meta.xml
-        | ╸📄 icon.png
-    | ╸📁 AppName2
-        | ╸📄 boot.dol
-        | ╸📄 meta.xml
-        | ╸📄 icon.png
+💾 USB Drive
+ ┗ 📁 apps
+   ┣ 📁 AppName1
+   ┃ ┣ 📄 boot.dol
+   ┃ ┣ 📄 meta.xml
+   ┃ ┗ 📄 icon.png
+   ┗ 📁 AppName2
+     ┣ 📄 boot.dol
+     ┣ 📄 meta.xml
+     ┗ 📄 icon.png
 ```
 
 `AppName1` és `AppName2` helyfoglaló nevek. Az `apps` mappában ne hozz létre egy másik `apps` nevű mappát.
